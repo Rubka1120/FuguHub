@@ -1,0 +1,44 @@
+[package]
+name = "fuguhub"
+version = "0.1.0"
+edition = "2024"
+authors = ["Rubka1120"]
+license = "BSD-2-Clause"
+description = "Clipboard history and character picker for Wayland desktops"
+
+[dependencies]
+anyhow="1"
+cosmic-settings-config={git="https://github.com/pop-os/cosmic-settings-daemon",rev="23f7469"}
+ron="0.11"
+async-channel="2"
+chrono="0.4"
+image={version="0.25",default-features=false,features=["png","jpeg","webp","bmp","gif","tiff"]}
+libcosmic={git="https://github.com/pop-os/libcosmic",default-features=false,features=["applet","multi-window","tokio","wayland","winit"]}
+cosmic-protocols={git="https://github.com/pop-os/cosmic-protocols",rev="32283d7",default-features=false,features=["client"]}
+rusqlite={version="0.40",features=["bundled"]}
+rustix={version="1",features=["event","fs","pipe","process"]}
+serde={version="1",features=["derive"]}
+serde_json="1"
+sha2="0.11"
+tempfile="3"
+wayland-client="0.31"
+wayland-protocols={version="0.32",features=["client","staging"]}
+ashpd={version="0.12.3",default-features=false,features=["tokio"]}
+tokio={version="1",features=["rt","time","macros"]}
+futures-util="0.3"
+wayland-protocols-wlr={version="0.3",features=["client"]}
+wayland-protocols-misc={version="0.3",features=["client"]}
+xkbcommon="0.9"
+
+[profile.dev]
+debug=0
+[profile.release]
+opt-level=2
+strip=true
+
+[dev-dependencies]
+roxmltree="0.20"
+
+[[example]]
+name="emoji_search"
+path="tools/emoji_search.rs"

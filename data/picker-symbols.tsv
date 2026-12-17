@@ -1,0 +1,1025 @@
+1	—	длинное тире | EM DASH
+1	–	короткое тире диапазон | EN DASH
+1	…	многоточие | HORIZONTAL ELLIPSIS
+1	«	кавычки влево налево | LEFT-POINTING DOUBLE ANGLE QUOTATION MARK
+1	»	кавычки вправо направо | RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK
+1	“	кавычки влево налево | LEFT DOUBLE QUOTATION MARK
+1	”	кавычки вправо направо | RIGHT DOUBLE QUOTATION MARK
+1	„	кавычки | DOUBLE LOW-9 QUOTATION MARK
+1	‟	кавычки | DOUBLE HIGH-REVERSED-9 QUOTATION MARK
+1	‘	кавычки влево налево | LEFT SINGLE QUOTATION MARK
+1	’	кавычки вправо направо | RIGHT SINGLE QUOTATION MARK
+1	‹	кавычки влево налево | SINGLE LEFT-POINTING ANGLE QUOTATION MARK
+1	›	кавычки вправо направо | SINGLE RIGHT-POINTING ANGLE QUOTATION MARK
+1	‐	дефис | HYPHEN
+1	‑	дефис | NON-BREAKING HYPHEN
+1	•	маркер точка | BULLET
+1	‣	маркер точка | TRIANGULAR BULLET
+1	·	маркер точка | MIDDLE DOT
+1	§	параграф | SECTION SIGN
+1	¶	абзац | PILCROW SIGN
+1	†	сноска | DAGGER
+1	‡	сноска | DOUBLE DAGGER
+1	№	номер | NUMERO SIGN
+1	¡	вопрос восклицание | INVERTED EXCLAMATION MARK
+1	¿	вопрос восклицание | INVERTED QUESTION MARK
+1	′	штрих минуты секунды | PRIME
+1	″	штрих минуты секунды | DOUBLE PRIME
+1	‰	промилле процент | PER MILLE SIGN
+1	‱	промилле процент | PER TEN THOUSAND SIGN
+2	₽	валюта рубль российский рубли рублей | RUBLE SIGN
+2	$	валюта доллар | DOLLAR SIGN
+2	€	валюта евро | EURO SIGN
+2	£	валюта фунт | POUND SIGN
+2	¥	валюта иена юань | YEN SIGN
+2	₿	валюта биткоин | BITCOIN SIGN
+2	₸	валюта тенге | TENGE SIGN
+2	₴	валюта гривна | HRYVNIA SIGN
+2	₾	валюта лари | LARI SIGN
+2	₹	валюта рупия | INDIAN RUPEE SIGN
+2	₺	валюта лира | TURKISH LIRA SIGN
+2	₩	валюта вона | WON SIGN
+2	¢	валюта цент | CENT SIGN
+2	₫	валюта донг | DONG SIGN
+2	₪	валюта шекель | NEW SHEQEL SIGN
+2	₼	валюта манат | MANAT SIGN
+2	֏	валюта драм | ARMENIAN DRAM SIGN
+2	฿	валюта бат | THAI CURRENCY SYMBOL BAHT
+2	₦	валюта найра | NAIRA SIGN
+2	₮	валюта тугрик | TUGRIK SIGN
+4	●	окружность круг | BLACK CIRCLE
+4	○	окружность круг | WHITE CIRCLE
+4	◉	окружность | FISHEYE
+4	◌	окружность круг | DOTTED CIRCLE
+4	◎	окружность | BULLSEYE
+4	◯	окружность круг | LARGE CIRCLE
+4	◍	окружность круг | CIRCLE WITH VERTICAL FILL
+4	◐	окружность влево налево круг | CIRCLE WITH LEFT HALF BLACK
+4	◑	окружность вправо направо круг | CIRCLE WITH RIGHT HALF BLACK
+4	◒	окружность круг | CIRCLE WITH LOWER HALF BLACK
+4	◓	окружность круг | CIRCLE WITH UPPER HALF BLACK
+4	◔	окружность вправо направо круг | CIRCLE WITH UPPER RIGHT QUADRANT BLACK
+4	◕	окружность влево налево круг | CIRCLE WITH ALL BUT UPPER LEFT QUADRANT BLACK
+4	◖	окружность влево налево круг | LEFT HALF BLACK CIRCLE
+4	◗	окружность вправо направо круг | RIGHT HALF BLACK CIRCLE
+4	◦	окружность | WHITE BULLET
+4	■	фигура квадрат | BLACK SQUARE
+4	□	фигура квадрат | WHITE SQUARE
+4	▪	фигура квадрат | BLACK SMALL SQUARE
+4	▫	фигура квадрат | WHITE SMALL SQUARE
+4	◼	фигура квадрат | BLACK MEDIUM SQUARE
+4	◻	фигура квадрат | WHITE MEDIUM SQUARE
+4	◩	фигура влево налево квадрат | SQUARE WITH UPPER LEFT DIAGONAL HALF BLACK
+4	◪	фигура вправо направо квадрат | SQUARE WITH LOWER RIGHT DIAGONAL HALF BLACK
+4	◧	фигура влево налево квадрат | SQUARE WITH LEFT HALF BLACK
+4	◨	фигура вправо направо квадрат | SQUARE WITH RIGHT HALF BLACK
+4	▣	фигура квадрат | WHITE SQUARE CONTAINING BLACK SMALL SQUARE
+4	▤	фигура квадрат | SQUARE WITH HORIZONTAL FILL
+4	▥	фигура квадрат | SQUARE WITH VERTICAL FILL
+4	▦	фигура квадрат | SQUARE WITH ORTHOGONAL CROSSHATCH FILL
+4	▧	фигура влево налево вправо направо квадрат | SQUARE WITH UPPER LEFT TO LOWER RIGHT FILL
+4	▨	фигура влево налево вправо направо квадрат | SQUARE WITH UPPER RIGHT TO LOWER LEFT FILL
+4	▩	фигура квадрат | SQUARE WITH DIAGONAL CROSSHATCH FILL
+4	▲	фигура треугольник | BLACK UP-POINTING TRIANGLE
+4	△	фигура треугольник | WHITE UP-POINTING TRIANGLE
+4	▶	фигура вправо направо треугольник | BLACK RIGHT-POINTING TRIANGLE
+4	▷	фигура вправо направо треугольник | WHITE RIGHT-POINTING TRIANGLE
+4	▼	фигура треугольник | BLACK DOWN-POINTING TRIANGLE
+4	▽	фигура треугольник | WHITE DOWN-POINTING TRIANGLE
+4	◀	фигура влево налево треугольник | BLACK LEFT-POINTING TRIANGLE
+4	◁	фигура влево налево треугольник | WHITE LEFT-POINTING TRIANGLE
+4	◢	фигура вправо направо треугольник | BLACK LOWER RIGHT TRIANGLE
+4	◣	фигура влево налево треугольник | BLACK LOWER LEFT TRIANGLE
+4	◤	фигура влево налево треугольник | BLACK UPPER LEFT TRIANGLE
+4	◥	фигура вправо направо треугольник | BLACK UPPER RIGHT TRIANGLE
+4	◆	ромб | BLACK DIAMOND
+4	◇	ромб | WHITE DIAMOND
+4	◈	ромб | WHITE DIAMOND CONTAINING BLACK SMALL DIAMOND
+4	◊	ромб | LOZENGE
+4	▬	прямоугольник | BLACK RECTANGLE
+4	▭	прямоугольник | WHITE RECTANGLE
+4	▮	прямоугольник | BLACK VERTICAL RECTANGLE
+4	▯	прямоугольник | WHITE VERTICAL RECTANGLE
+4	░	заливка | LIGHT SHADE
+4	▒	заливка | MEDIUM SHADE
+4	▓	заливка | DARK SHADE
+4	█	заливка | FULL BLOCK
+4	▄	заливка | LOWER HALF BLOCK
+4	▀	заливка | UPPER HALF BLOCK
+4	─	линия рамка угол | BOX DRAWINGS LIGHT HORIZONTAL
+4	│	линия рамка угол | BOX DRAWINGS LIGHT VERTICAL
+4	┌	линия рамка угол вправо направо | BOX DRAWINGS LIGHT DOWN AND RIGHT
+4	┐	линия рамка угол влево налево | BOX DRAWINGS LIGHT DOWN AND LEFT
+4	└	линия рамка угол вправо направо | BOX DRAWINGS LIGHT UP AND RIGHT
+4	┘	линия рамка угол влево налево | BOX DRAWINGS LIGHT UP AND LEFT
+4	├	линия рамка угол вправо направо | BOX DRAWINGS LIGHT VERTICAL AND RIGHT
+4	┤	линия рамка угол влево налево | BOX DRAWINGS LIGHT VERTICAL AND LEFT
+4	┬	линия рамка угол | BOX DRAWINGS LIGHT DOWN AND HORIZONTAL
+4	┴	линия рамка угол | BOX DRAWINGS LIGHT UP AND HORIZONTAL
+4	┼	линия рамка угол | BOX DRAWINGS LIGHT VERTICAL AND HORIZONTAL
+4	═	линия рамка угол | BOX DRAWINGS DOUBLE HORIZONTAL
+4	║	линия рамка угол | BOX DRAWINGS DOUBLE VERTICAL
+4	╔	линия рамка угол вправо направо | BOX DRAWINGS DOUBLE DOWN AND RIGHT
+4	╗	линия рамка угол влево налево | BOX DRAWINGS DOUBLE DOWN AND LEFT
+4	╚	линия рамка угол вправо направо | BOX DRAWINGS DOUBLE UP AND RIGHT
+4	╝	линия рамка угол влево налево | BOX DRAWINGS DOUBLE UP AND LEFT
+4	╠	линия рамка угол вправо направо | BOX DRAWINGS DOUBLE VERTICAL AND RIGHT
+4	╣	линия рамка угол влево налево | BOX DRAWINGS DOUBLE VERTICAL AND LEFT
+4	╦	линия рамка угол | BOX DRAWINGS DOUBLE DOWN AND HORIZONTAL
+4	╩	линия рамка угол | BOX DRAWINGS DOUBLE UP AND HORIZONTAL
+4	╬	линия рамка угол | BOX DRAWINGS DOUBLE VERTICAL AND HORIZONTAL
+5	±	плюс минус | PLUS-MINUS SIGN
+5	∓	плюс минус | MINUS-OR-PLUS SIGN
+5	×	умножение умножить | MULTIPLICATION SIGN
+5	⋅	умножение умножить | DOT OPERATOR
+5	÷	деление разделить | DIVISION SIGN
+5	∕	деление разделить | DIVISION SLASH
+5	−	минус | MINUS SIGN
+5	∝	пропорционально | PROPORTIONAL TO
+5	≈	равно приближение неравенство | ALMOST EQUAL TO
+5	≃	равно приближение неравенство | ASYMPTOTICALLY EQUAL TO
+5	≅	равно приближение неравенство | APPROXIMATELY EQUAL TO
+5	≡	равно приближение неравенство | IDENTICAL TO
+5	≠	равно приближение неравенство | NOT EQUAL TO
+5	≤	меньше больше | LESS-THAN OR EQUAL TO
+5	≥	меньше больше | GREATER-THAN OR EQUAL TO
+5	≪	меньше больше | MUCH LESS-THAN
+5	≫	меньше больше | MUCH GREATER-THAN
+5	∞	бесконечность бесконечно | INFINITY
+5	√	квадратный корень кубический квадрат | SQUARE ROOT
+5	∛	квадратный корень кубический | CUBE ROOT
+5	∜	квадратный корень кубический | FOURTH ROOT
+5	∑	сумма | N-ARY SUMMATION
+5	∏	произведение | N-ARY PRODUCT
+5	∫	интеграл | INTEGRAL
+5	∬	интеграл | DOUBLE INTEGRAL
+5	∭	интеграл | TRIPLE INTEGRAL
+5	∮	интеграл | CONTOUR INTEGRAL
+5	∂	производная дельта | PARTIAL DIFFERENTIAL
+5	∇	производная дельта | NABLA
+5	∆	производная дельта | INCREMENT
+5	∈	множество | ELEMENT OF
+5	∉	множество | NOT AN ELEMENT OF
+5	∅	множество | EMPTY SET
+5	∩	множество | INTERSECTION
+5	∪	множество | UNION
+5	⊂	множество | SUBSET OF
+5	⊃	множество | SUPERSET OF
+5	⊆	множество | SUBSET OF OR EQUAL TO
+5	⊇	множество | SUPERSET OF OR EQUAL TO
+5	∀	логика | FOR ALL
+5	∃	логика | THERE EXISTS
+5	¬	логика | NOT SIGN
+5	∧	логика | LOGICAL AND
+5	∨	логика | LOGICAL OR
+5	⊕	логика круг | CIRCLED PLUS
+5	⊗	логика круг | CIRCLED TIMES
+5	∠	угол | ANGLE
+5	⊥	угол | UP TACK
+5	∥	угол | PARALLEL TO
+5	°	градус | DEGREE SIGN
+5	½	дробь | VULGAR FRACTION ONE HALF
+5	⅓	дробь | VULGAR FRACTION ONE THIRD
+5	⅔	дробь | VULGAR FRACTION TWO THIRDS
+5	¼	дробь | VULGAR FRACTION ONE QUARTER
+5	¾	дробь | VULGAR FRACTION THREE QUARTERS
+5	⅛	дробь | VULGAR FRACTION ONE EIGHTH
+5	⅜	дробь | VULGAR FRACTION THREE EIGHTHS
+5	⅝	дробь | VULGAR FRACTION FIVE EIGHTHS
+5	⅞	дробь | VULGAR FRACTION SEVEN EIGHTHS
+5	⁰	степень верхний индекс | SUPERSCRIPT ZERO
+5	¹	степень верхний индекс | SUPERSCRIPT ONE
+5	²	степень верхний индекс | SUPERSCRIPT TWO
+5	³	степень верхний индекс | SUPERSCRIPT THREE
+5	⁴	степень верхний индекс | SUPERSCRIPT FOUR
+5	⁵	степень верхний индекс | SUPERSCRIPT FIVE
+5	⁶	степень верхний индекс | SUPERSCRIPT SIX
+5	⁷	степень верхний индекс | SUPERSCRIPT SEVEN
+5	⁸	степень верхний индекс | SUPERSCRIPT EIGHT
+5	⁹	степень верхний индекс | SUPERSCRIPT NINE
+5	₀	нижний индекс | SUBSCRIPT ZERO
+5	₁	нижний индекс | SUBSCRIPT ONE
+5	₂	нижний индекс | SUBSCRIPT TWO
+5	₃	нижний индекс | SUBSCRIPT THREE
+5	₄	нижний индекс | SUBSCRIPT FOUR
+5	₅	нижний индекс | SUBSCRIPT FIVE
+5	₆	нижний индекс | SUBSCRIPT SIX
+5	₇	нижний индекс | SUBSCRIPT SEVEN
+5	₈	нижний индекс | SUBSCRIPT EIGHT
+5	₉	нижний индекс | SUBSCRIPT NINE
+6	⚠	внимание предупреждение | WARNING SIGN
+6	©	копирайт авторское право вправо направо | COPYRIGHT SIGN
+6	®	товарный знак регистрация | REGISTERED SIGN
+6	™	товарный знак регистрация | TRADE MARK SIGN
+6	℠	товарный знак регистрация | SERVICE MARK
+6	✓	галочка верно | CHECK MARK
+6	✔	галочка верно | HEAVY CHECK MARK
+6	☑	галочка верно | BALLOT BOX WITH CHECK
+6	✗	крестик | BALLOT X
+6	✘	крестик | HEAVY BALLOT X
+6	☒	крестик | BALLOT BOX WITH X
+6	★	звезда | BLACK STAR
+6	☆	звезда | WHITE STAR
+6	✦	звезда | BLACK FOUR POINTED STAR
+6	✧	звезда | WHITE FOUR POINTED STAR
+6	✩	звезда | STRESS OUTLINED WHITE STAR
+6	✪	звезда круг | CIRCLED WHITE STAR
+6	♡	сердце | WHITE HEART SUIT
+6	♥	сердце | BLACK HEART SUIT
+6	♠	карты масть | BLACK SPADE SUIT
+6	♣	карты масть | BLACK CLUB SUIT
+6	♦	карты масть | BLACK DIAMOND SUIT
+6	♤	карты масть | WHITE SPADE SUIT
+6	♧	карты масть | WHITE CLUB SUIT
+6	♢	карты масть | WHITE DIAMOND SUIT
+6	♩	ноты музыка | QUARTER NOTE
+6	♪	ноты музыка | EIGHTH NOTE
+6	♫	ноты музыка | BEAMED EIGHTH NOTES
+6	♬	ноты музыка | BEAMED SIXTEENTH NOTES
+6	♭	ноты музыка | MUSIC FLAT SIGN
+6	♮	ноты музыка | MUSIC NATURAL SIGN
+6	♯	ноты музыка | MUSIC SHARP SIGN
+6	☀	погода | BLACK SUN WITH RAYS
+6	☁	погода | CLOUD
+6	☂	погода | UMBRELLA
+6	☃	погода | SNOWMAN
+6	☄	погода | COMET
+6	☾	погода | LAST QUARTER MOON
+6	☽	погода | FIRST QUARTER MOON
+6	☐	клавиатура | BALLOT BOX
+6	⌘	клавиатура | PLACE OF INTEREST SIGN
+6	⌥	клавиатура | OPTION KEY
+6	⌃	клавиатура | UP ARROWHEAD
+6	⇧	клавиатура вверх | UPWARDS WHITE ARROW
+6	⌫	клавиатура влево налево | ERASE TO THE LEFT
+6	⎋	клавиатура круг | BROKEN CIRCLE WITH NORTHWEST ARROW
+6	⏎	клавиатура | RETURN SYMBOL
+6	⚑	флаг | BLACK FLAG
+6	⚐	флаг | WHITE FLAG
+6	♀	пол | FEMALE SIGN
+6	♂	пол | MALE SIGN
+6	♔	шахматы | WHITE CHESS KING
+6	♕	шахматы | WHITE CHESS QUEEN
+6	♖	шахматы | WHITE CHESS ROOK
+6	♗	шахматы | WHITE CHESS BISHOP
+6	♘	шахматы | WHITE CHESS KNIGHT
+6	♙	шахматы | WHITE CHESS PAWN
+6	♚	шахматы | BLACK CHESS KING
+6	♛	шахматы | BLACK CHESS QUEEN
+6	♜	шахматы | BLACK CHESS ROOK
+6	♝	шахматы | BLACK CHESS BISHOP
+6	♞	шахматы | BLACK CHESS KNIGHT
+6	♟	шахматы | BLACK CHESS PAWN
+8	←	стрелка направление влево налево | LEFTWARDS ARROW
+8	→	стрелка направление вправо направо | RIGHTWARDS ARROW
+8	↑	стрелка направление вверх | UPWARDS ARROW
+8	↓	стрелка направление вниз | DOWNWARDS ARROW
+8	↔	стрелка направление влево налево вправо направо | LEFT RIGHT ARROW
+8	↕	стрелка направление | UP DOWN ARROW
+8	↖	стрелка направление | NORTH WEST ARROW
+8	↗	стрелка направление | NORTH EAST ARROW
+8	↘	стрелка направление | SOUTH EAST ARROW
+8	↙	стрелка направление | SOUTH WEST ARROW
+8	⇐	стрелка направление влево налево | LEFTWARDS DOUBLE ARROW
+8	⇒	стрелка направление вправо направо | RIGHTWARDS DOUBLE ARROW
+8	⇑	стрелка направление вверх | UPWARDS DOUBLE ARROW
+8	⇓	стрелка направление вниз | DOWNWARDS DOUBLE ARROW
+8	⇔	стрелка направление влево налево вправо направо | LEFT RIGHT DOUBLE ARROW
+8	⇕	стрелка направление | UP DOWN DOUBLE ARROW
+8	↩	стрелка направление влево налево | LEFTWARDS ARROW WITH HOOK
+8	↪	стрелка направление вправо направо | RIGHTWARDS ARROW WITH HOOK
+8	↺	стрелка направление круг | ANTICLOCKWISE OPEN CIRCLE ARROW
+8	↻	стрелка направление круг | CLOCKWISE OPEN CIRCLE ARROW
+8	↰	стрелка направление влево налево вверх | UPWARDS ARROW WITH TIP LEFTWARDS
+8	↱	стрелка направление вправо направо вверх | UPWARDS ARROW WITH TIP RIGHTWARDS
+8	↲	стрелка направление влево налево вниз | DOWNWARDS ARROW WITH TIP LEFTWARDS
+8	↳	стрелка направление вправо направо вниз | DOWNWARDS ARROW WITH TIP RIGHTWARDS
+8	↵	стрелка направление влево налево вниз | DOWNWARDS ARROW WITH CORNER LEFTWARDS
+8	⇄	стрелка направление влево налево вправо направо | RIGHTWARDS ARROW OVER LEFTWARDS ARROW
+8	⇆	стрелка направление влево налево вправо направо | LEFTWARDS ARROW OVER RIGHTWARDS ARROW
+8	⇅	стрелка направление влево налево вверх вниз | UPWARDS ARROW LEFTWARDS OF DOWNWARDS ARROW
+8	⇋	стрелка направление влево налево вправо направо | LEFTWARDS HARPOON OVER RIGHTWARDS HARPOON
+8	⇌	стрелка направление влево налево вправо направо | RIGHTWARDS HARPOON OVER LEFTWARDS HARPOON
+8	⇠	стрелка направление влево налево | LEFTWARDS DASHED ARROW
+8	⇢	стрелка направление вправо направо | RIGHTWARDS DASHED ARROW
+8	⇡	стрелка направление вверх | UPWARDS DASHED ARROW
+8	⇣	стрелка направление вниз | DOWNWARDS DASHED ARROW
+8	↤	стрелка направление влево налево | LEFTWARDS ARROW FROM BAR
+8	↦	стрелка направление вправо направо | RIGHTWARDS ARROW FROM BAR
+8	↥	стрелка направление вверх | UPWARDS ARROW FROM BAR
+8	↧	стрелка направление вниз | DOWNWARDS ARROW FROM BAR
+8	➜	стрелка направление вправо направо | HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+8	➝	стрелка направление вправо направо треугольник | TRIANGLE-HEADED RIGHTWARDS ARROW
+8	➞	стрелка направление вправо направо треугольник | HEAVY TRIANGLE-HEADED RIGHTWARDS ARROW
+8	➟	стрелка направление вправо направо треугольник | DASHED TRIANGLE-HEADED RIGHTWARDS ARROW
+8	➠	стрелка направление вправо направо треугольник | HEAVY DASHED TRIANGLE-HEADED RIGHTWARDS ARROW
+8	➡	стрелка направление вправо направо | BLACK RIGHTWARDS ARROW
+8	⟵	стрелка направление влево налево | LONG LEFTWARDS ARROW
+8	⟶	стрелка направление вправо направо | LONG RIGHTWARDS ARROW
+8	⟷	стрелка направление влево налево вправо направо | LONG LEFT RIGHT ARROW
+8	⟸	стрелка направление влево налево | LONG LEFTWARDS DOUBLE ARROW
+8	⟹	стрелка направление вправо направо | LONG RIGHTWARDS DOUBLE ARROW
+8	⟺	стрелка направление влево налево вправо направо | LONG LEFT RIGHT DOUBLE ARROW
+3	À	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER A WITH GRAVE
+3	Á	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER A WITH ACUTE
+3	Â	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER A WITH CIRCUMFLEX
+3	Ã	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER A WITH TILDE
+3	Ä	латиница латинская буква умлаут заглавная | LATIN CAPITAL LETTER A WITH DIAERESIS
+3	Å	латиница латинская буква заглавная кольцо | LATIN CAPITAL LETTER A WITH RING ABOVE
+3	Æ	латиница латинская буква заглавная | LATIN CAPITAL LETTER AE
+3	Ç	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER C WITH CEDILLA
+3	È	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER E WITH GRAVE
+3	É	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER E WITH ACUTE
+3	Ê	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER E WITH CIRCUMFLEX
+3	Ë	латиница латинская буква умлаут заглавная | LATIN CAPITAL LETTER E WITH DIAERESIS
+3	Ì	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER I WITH GRAVE
+3	Í	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER I WITH ACUTE
+3	Î	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER I WITH CIRCUMFLEX
+3	Ï	латиница латинская буква умлаут заглавная | LATIN CAPITAL LETTER I WITH DIAERESIS
+3	Ð	латиница латинская буква заглавная | LATIN CAPITAL LETTER ETH
+3	Ñ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER N WITH TILDE
+3	Ò	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER O WITH GRAVE
+3	Ó	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER O WITH ACUTE
+3	Ô	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER O WITH CIRCUMFLEX
+3	Õ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER O WITH TILDE
+3	Ö	латиница латинская буква умлаут заглавная | LATIN CAPITAL LETTER O WITH DIAERESIS
+3	Ø	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER O WITH STROKE
+3	Ù	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER U WITH GRAVE
+3	Ú	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER U WITH ACUTE
+3	Û	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER U WITH CIRCUMFLEX
+3	Ü	латиница латинская буква умлаут заглавная | LATIN CAPITAL LETTER U WITH DIAERESIS
+3	Ý	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER Y WITH ACUTE
+3	Þ	латиница латинская буква заглавная | LATIN CAPITAL LETTER THORN
+3	ß	латиница латинская буква строчная | LATIN SMALL LETTER SHARP S
+3	à	латиница латинская буква гравис строчная | LATIN SMALL LETTER A WITH GRAVE
+3	á	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER A WITH ACUTE
+3	â	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER A WITH CIRCUMFLEX
+3	ã	латиница латинская буква тильда строчная | LATIN SMALL LETTER A WITH TILDE
+3	ä	латиница латинская буква умлаут строчная | LATIN SMALL LETTER A WITH DIAERESIS
+3	å	латиница латинская буква строчная кольцо | LATIN SMALL LETTER A WITH RING ABOVE
+3	æ	латиница латинская буква строчная | LATIN SMALL LETTER AE
+3	ç	латиница латинская буква седиль строчная | LATIN SMALL LETTER C WITH CEDILLA
+3	è	латиница латинская буква гравис строчная | LATIN SMALL LETTER E WITH GRAVE
+3	é	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER E WITH ACUTE
+3	ê	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER E WITH CIRCUMFLEX
+3	ë	латиница латинская буква умлаут строчная | LATIN SMALL LETTER E WITH DIAERESIS
+3	ì	латиница латинская буква гравис строчная | LATIN SMALL LETTER I WITH GRAVE
+3	í	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER I WITH ACUTE
+3	î	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER I WITH CIRCUMFLEX
+3	ï	латиница латинская буква умлаут строчная | LATIN SMALL LETTER I WITH DIAERESIS
+3	ð	латиница латинская буква строчная | LATIN SMALL LETTER ETH
+3	ñ	латиница латинская буква тильда строчная | LATIN SMALL LETTER N WITH TILDE
+3	ò	латиница латинская буква гравис строчная | LATIN SMALL LETTER O WITH GRAVE
+3	ó	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER O WITH ACUTE
+3	ô	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER O WITH CIRCUMFLEX
+3	õ	латиница латинская буква тильда строчная | LATIN SMALL LETTER O WITH TILDE
+3	ö	латиница латинская буква умлаут строчная | LATIN SMALL LETTER O WITH DIAERESIS
+3	ø	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER O WITH STROKE
+3	ù	латиница латинская буква гравис строчная | LATIN SMALL LETTER U WITH GRAVE
+3	ú	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER U WITH ACUTE
+3	û	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER U WITH CIRCUMFLEX
+3	ü	латиница латинская буква умлаут строчная | LATIN SMALL LETTER U WITH DIAERESIS
+3	ý	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER Y WITH ACUTE
+3	þ	латиница латинская буква строчная | LATIN SMALL LETTER THORN
+3	ÿ	латиница латинская буква умлаут строчная | LATIN SMALL LETTER Y WITH DIAERESIS
+3	Ā	латиница латинская буква заглавная макрон | LATIN CAPITAL LETTER A WITH MACRON
+3	ā	латиница латинская буква строчная макрон | LATIN SMALL LETTER A WITH MACRON
+3	Ă	латиница латинская буква заглавная | LATIN CAPITAL LETTER A WITH BREVE
+3	ă	латиница латинская буква строчная | LATIN SMALL LETTER A WITH BREVE
+3	Ą	латиница латинская буква заглавная | LATIN CAPITAL LETTER A WITH OGONEK
+3	ą	латиница латинская буква строчная | LATIN SMALL LETTER A WITH OGONEK
+3	Ć	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER C WITH ACUTE
+3	ć	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER C WITH ACUTE
+3	Ĉ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER C WITH CIRCUMFLEX
+3	ĉ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER C WITH CIRCUMFLEX
+3	Ċ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER C WITH DOT ABOVE
+3	ċ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER C WITH DOT ABOVE
+3	Č	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER C WITH CARON
+3	č	латиница латинская буква строчная гачек | LATIN SMALL LETTER C WITH CARON
+3	Ď	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER D WITH CARON
+3	ď	латиница латинская буква строчная гачек | LATIN SMALL LETTER D WITH CARON
+3	Đ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER D WITH STROKE
+3	đ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER D WITH STROKE
+3	Ē	латиница латинская буква заглавная макрон | LATIN CAPITAL LETTER E WITH MACRON
+3	ē	латиница латинская буква строчная макрон | LATIN SMALL LETTER E WITH MACRON
+3	Ĕ	латиница латинская буква заглавная | LATIN CAPITAL LETTER E WITH BREVE
+3	ĕ	латиница латинская буква строчная | LATIN SMALL LETTER E WITH BREVE
+3	Ė	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER E WITH DOT ABOVE
+3	ė	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER E WITH DOT ABOVE
+3	Ę	латиница латинская буква заглавная | LATIN CAPITAL LETTER E WITH OGONEK
+3	ę	латиница латинская буква строчная | LATIN SMALL LETTER E WITH OGONEK
+3	Ě	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER E WITH CARON
+3	ě	латиница латинская буква строчная гачек | LATIN SMALL LETTER E WITH CARON
+3	Ĝ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER G WITH CIRCUMFLEX
+3	ĝ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER G WITH CIRCUMFLEX
+3	Ğ	латиница латинская буква заглавная | LATIN CAPITAL LETTER G WITH BREVE
+3	ğ	латиница латинская буква строчная | LATIN SMALL LETTER G WITH BREVE
+3	Ġ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER G WITH DOT ABOVE
+3	ġ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER G WITH DOT ABOVE
+3	Ģ	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER G WITH CEDILLA
+3	ģ	латиница латинская буква седиль строчная | LATIN SMALL LETTER G WITH CEDILLA
+3	Ĥ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER H WITH CIRCUMFLEX
+3	ĥ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER H WITH CIRCUMFLEX
+3	Ħ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER H WITH STROKE
+3	ħ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER H WITH STROKE
+3	Ĩ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER I WITH TILDE
+3	ĩ	латиница латинская буква тильда строчная | LATIN SMALL LETTER I WITH TILDE
+3	Ī	латиница латинская буква заглавная макрон | LATIN CAPITAL LETTER I WITH MACRON
+3	ī	латиница латинская буква строчная макрон | LATIN SMALL LETTER I WITH MACRON
+3	Ĭ	латиница латинская буква заглавная | LATIN CAPITAL LETTER I WITH BREVE
+3	ĭ	латиница латинская буква строчная | LATIN SMALL LETTER I WITH BREVE
+3	Į	латиница латинская буква заглавная | LATIN CAPITAL LETTER I WITH OGONEK
+3	į	латиница латинская буква строчная | LATIN SMALL LETTER I WITH OGONEK
+3	İ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER I WITH DOT ABOVE
+3	ı	латиница латинская буква строчная | LATIN SMALL LETTER DOTLESS I
+3	Ĳ	латиница латинская буква лигатура | LATIN CAPITAL LIGATURE IJ
+3	ĳ	латиница латинская буква лигатура | LATIN SMALL LIGATURE IJ
+3	Ĵ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER J WITH CIRCUMFLEX
+3	ĵ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER J WITH CIRCUMFLEX
+3	Ķ	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER K WITH CEDILLA
+3	ķ	латиница латинская буква седиль строчная | LATIN SMALL LETTER K WITH CEDILLA
+3	ĸ	латиница латинская буква строчная | LATIN SMALL LETTER KRA
+3	Ĺ	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER L WITH ACUTE
+3	ĺ	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER L WITH ACUTE
+3	Ļ	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER L WITH CEDILLA
+3	ļ	латиница латинская буква седиль строчная | LATIN SMALL LETTER L WITH CEDILLA
+3	Ľ	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER L WITH CARON
+3	ľ	латиница латинская буква строчная гачек | LATIN SMALL LETTER L WITH CARON
+3	Ŀ	латиница латинская буква заглавная | LATIN CAPITAL LETTER L WITH MIDDLE DOT
+3	ŀ	латиница латинская буква строчная | LATIN SMALL LETTER L WITH MIDDLE DOT
+3	Ł	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER L WITH STROKE
+3	ł	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER L WITH STROKE
+3	Ń	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER N WITH ACUTE
+3	ń	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER N WITH ACUTE
+3	Ņ	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER N WITH CEDILLA
+3	ņ	латиница латинская буква седиль строчная | LATIN SMALL LETTER N WITH CEDILLA
+3	Ň	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER N WITH CARON
+3	ň	латиница латинская буква строчная гачек | LATIN SMALL LETTER N WITH CARON
+3	ŉ	латиница латинская буква строчная | LATIN SMALL LETTER N PRECEDED BY APOSTROPHE
+3	Ŋ	латиница латинская буква заглавная | LATIN CAPITAL LETTER ENG
+3	ŋ	латиница латинская буква строчная | LATIN SMALL LETTER ENG
+3	Ō	латиница латинская буква заглавная макрон | LATIN CAPITAL LETTER O WITH MACRON
+3	ō	латиница латинская буква строчная макрон | LATIN SMALL LETTER O WITH MACRON
+3	Ŏ	латиница латинская буква заглавная | LATIN CAPITAL LETTER O WITH BREVE
+3	ŏ	латиница латинская буква строчная | LATIN SMALL LETTER O WITH BREVE
+3	Ő	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER O WITH DOUBLE ACUTE
+3	ő	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER O WITH DOUBLE ACUTE
+3	Œ	латиница латинская буква лигатура | LATIN CAPITAL LIGATURE OE
+3	œ	латиница латинская буква лигатура | LATIN SMALL LIGATURE OE
+3	Ŕ	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER R WITH ACUTE
+3	ŕ	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER R WITH ACUTE
+3	Ŗ	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER R WITH CEDILLA
+3	ŗ	латиница латинская буква седиль строчная | LATIN SMALL LETTER R WITH CEDILLA
+3	Ř	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER R WITH CARON
+3	ř	латиница латинская буква строчная гачек | LATIN SMALL LETTER R WITH CARON
+3	Ś	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER S WITH ACUTE
+3	ś	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER S WITH ACUTE
+3	Ŝ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER S WITH CIRCUMFLEX
+3	ŝ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER S WITH CIRCUMFLEX
+3	Ş	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER S WITH CEDILLA
+3	ş	латиница латинская буква седиль строчная | LATIN SMALL LETTER S WITH CEDILLA
+3	Š	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER S WITH CARON
+3	š	латиница латинская буква строчная гачек | LATIN SMALL LETTER S WITH CARON
+3	Ţ	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER T WITH CEDILLA
+3	ţ	латиница латинская буква седиль строчная | LATIN SMALL LETTER T WITH CEDILLA
+3	Ť	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER T WITH CARON
+3	ť	латиница латинская буква строчная гачек | LATIN SMALL LETTER T WITH CARON
+3	Ŧ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER T WITH STROKE
+3	ŧ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER T WITH STROKE
+3	Ũ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER U WITH TILDE
+3	ũ	латиница латинская буква тильда строчная | LATIN SMALL LETTER U WITH TILDE
+3	Ū	латиница латинская буква заглавная макрон | LATIN CAPITAL LETTER U WITH MACRON
+3	ū	латиница латинская буква строчная макрон | LATIN SMALL LETTER U WITH MACRON
+3	Ŭ	латиница латинская буква заглавная | LATIN CAPITAL LETTER U WITH BREVE
+3	ŭ	латиница латинская буква строчная | LATIN SMALL LETTER U WITH BREVE
+3	Ů	латиница латинская буква заглавная кольцо | LATIN CAPITAL LETTER U WITH RING ABOVE
+3	ů	латиница латинская буква строчная кольцо | LATIN SMALL LETTER U WITH RING ABOVE
+3	Ű	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER U WITH DOUBLE ACUTE
+3	ű	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER U WITH DOUBLE ACUTE
+3	Ų	латиница латинская буква заглавная | LATIN CAPITAL LETTER U WITH OGONEK
+3	ų	латиница латинская буква строчная | LATIN SMALL LETTER U WITH OGONEK
+3	Ŵ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER W WITH CIRCUMFLEX
+3	ŵ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER W WITH CIRCUMFLEX
+3	Ŷ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER Y WITH CIRCUMFLEX
+3	ŷ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER Y WITH CIRCUMFLEX
+3	Ÿ	латиница латинская буква умлаут заглавная | LATIN CAPITAL LETTER Y WITH DIAERESIS
+3	Ź	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER Z WITH ACUTE
+3	ź	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER Z WITH ACUTE
+3	Ż	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER Z WITH DOT ABOVE
+3	ż	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER Z WITH DOT ABOVE
+3	Ž	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER Z WITH CARON
+3	ž	латиница латинская буква строчная гачек | LATIN SMALL LETTER Z WITH CARON
+3	ſ	латиница латинская буква строчная | LATIN SMALL LETTER LONG S
+3	ƀ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER B WITH STROKE
+3	Ɓ	латиница латинская буква заглавная | LATIN CAPITAL LETTER B WITH HOOK
+3	Ƃ	латиница латинская буква заглавная | LATIN CAPITAL LETTER B WITH TOPBAR
+3	ƃ	латиница латинская буква строчная | LATIN SMALL LETTER B WITH TOPBAR
+3	Ƅ	латиница латинская буква заглавная | LATIN CAPITAL LETTER TONE SIX
+3	ƅ	латиница латинская буква строчная | LATIN SMALL LETTER TONE SIX
+3	Ɔ	латиница латинская буква заглавная | LATIN CAPITAL LETTER OPEN O
+3	Ƈ	латиница латинская буква заглавная | LATIN CAPITAL LETTER C WITH HOOK
+3	ƈ	латиница латинская буква строчная | LATIN SMALL LETTER C WITH HOOK
+3	Ɖ	латиница латинская буква заглавная | LATIN CAPITAL LETTER AFRICAN D
+3	Ɗ	латиница латинская буква заглавная | LATIN CAPITAL LETTER D WITH HOOK
+3	Ƌ	латиница латинская буква заглавная | LATIN CAPITAL LETTER D WITH TOPBAR
+3	ƌ	латиница латинская буква строчная | LATIN SMALL LETTER D WITH TOPBAR
+3	ƍ	латиница латинская буква строчная | LATIN SMALL LETTER TURNED DELTA
+3	Ǝ	латиница латинская буква заглавная | LATIN CAPITAL LETTER REVERSED E
+3	Ə	латиница латинская буква заглавная | LATIN CAPITAL LETTER SCHWA
+3	Ɛ	латиница латинская буква заглавная | LATIN CAPITAL LETTER OPEN E
+3	Ƒ	латиница латинская буква заглавная | LATIN CAPITAL LETTER F WITH HOOK
+3	ƒ	латиница латинская буква строчная | LATIN SMALL LETTER F WITH HOOK
+3	Ɠ	латиница латинская буква заглавная | LATIN CAPITAL LETTER G WITH HOOK
+3	Ɣ	латиница латинская буква заглавная | LATIN CAPITAL LETTER GAMMA
+3	ƕ	латиница латинская буква строчная | LATIN SMALL LETTER HV
+3	Ɩ	латиница латинская буква заглавная | LATIN CAPITAL LETTER IOTA
+3	Ɨ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER I WITH STROKE
+3	Ƙ	латиница латинская буква заглавная | LATIN CAPITAL LETTER K WITH HOOK
+3	ƙ	латиница латинская буква строчная | LATIN SMALL LETTER K WITH HOOK
+3	ƚ	латиница латинская буква строчная | LATIN SMALL LETTER L WITH BAR
+3	ƛ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER LAMBDA WITH STROKE
+3	Ɯ	латиница латинская буква заглавная | LATIN CAPITAL LETTER TURNED M
+3	Ɲ	латиница латинская буква влево налево заглавная | LATIN CAPITAL LETTER N WITH LEFT HOOK
+3	ƞ	латиница латинская буква вправо направо строчная | LATIN SMALL LETTER N WITH LONG RIGHT LEG
+3	Ɵ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER O WITH MIDDLE TILDE
+3	Ơ	латиница латинская буква заглавная | LATIN CAPITAL LETTER O WITH HORN
+3	ơ	латиница латинская буква строчная | LATIN SMALL LETTER O WITH HORN
+3	Ƣ	латиница латинская буква заглавная | LATIN CAPITAL LETTER OI
+3	ƣ	латиница латинская буква строчная | LATIN SMALL LETTER OI
+3	Ƥ	латиница латинская буква заглавная | LATIN CAPITAL LETTER P WITH HOOK
+3	ƥ	латиница латинская буква строчная | LATIN SMALL LETTER P WITH HOOK
+3	Ʀ	латиница латинская буква | LATIN LETTER YR
+3	Ƨ	латиница латинская буква заглавная | LATIN CAPITAL LETTER TONE TWO
+3	ƨ	латиница латинская буква строчная | LATIN SMALL LETTER TONE TWO
+3	Ʃ	латиница латинская буква заглавная | LATIN CAPITAL LETTER ESH
+3	ƪ	латиница латинская буква | LATIN LETTER REVERSED ESH LOOP
+3	ƫ	латиница латинская буква строчная | LATIN SMALL LETTER T WITH PALATAL HOOK
+3	Ƭ	латиница латинская буква заглавная | LATIN CAPITAL LETTER T WITH HOOK
+3	ƭ	латиница латинская буква строчная | LATIN SMALL LETTER T WITH HOOK
+3	Ʈ	латиница латинская буква заглавная | LATIN CAPITAL LETTER T WITH RETROFLEX HOOK
+3	Ư	латиница латинская буква заглавная | LATIN CAPITAL LETTER U WITH HORN
+3	ư	латиница латинская буква строчная | LATIN SMALL LETTER U WITH HORN
+3	Ʊ	латиница латинская буква заглавная | LATIN CAPITAL LETTER UPSILON
+3	Ʋ	латиница латинская буква заглавная | LATIN CAPITAL LETTER V WITH HOOK
+3	Ƴ	латиница латинская буква заглавная | LATIN CAPITAL LETTER Y WITH HOOK
+3	ƴ	латиница латинская буква строчная | LATIN SMALL LETTER Y WITH HOOK
+3	Ƶ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER Z WITH STROKE
+3	ƶ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER Z WITH STROKE
+3	Ʒ	латиница латинская буква заглавная | LATIN CAPITAL LETTER EZH
+3	Ƹ	латиница латинская буква заглавная | LATIN CAPITAL LETTER EZH REVERSED
+3	ƹ	латиница латинская буква строчная | LATIN SMALL LETTER EZH REVERSED
+3	ƺ	латиница латинская буква строчная | LATIN SMALL LETTER EZH WITH TAIL
+3	ƻ	латиница латинская буква перечёркнутая | LATIN LETTER TWO WITH STROKE
+3	Ƽ	латиница латинская буква заглавная | LATIN CAPITAL LETTER TONE FIVE
+3	ƽ	латиница латинская буква строчная | LATIN SMALL LETTER TONE FIVE
+3	ƾ	латиница латинская буква перечёркнутая | LATIN LETTER INVERTED GLOTTAL STOP WITH STROKE
+3	ƿ	латиница латинская буква | LATIN LETTER WYNN
+3	ǀ	латиница латинская буква | LATIN LETTER DENTAL CLICK
+3	ǁ	латиница латинская буква | LATIN LETTER LATERAL CLICK
+3	ǂ	латиница латинская буква | LATIN LETTER ALVEOLAR CLICK
+3	ǃ	латиница латинская буква | LATIN LETTER RETROFLEX CLICK
+3	Ǆ	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER DZ WITH CARON
+3	ǅ	латиница латинская буква строчная заглавная гачек | LATIN CAPITAL LETTER D WITH SMALL LETTER Z WITH CARON
+3	ǆ	латиница латинская буква строчная гачек | LATIN SMALL LETTER DZ WITH CARON
+3	Ǉ	латиница латинская буква заглавная | LATIN CAPITAL LETTER LJ
+3	ǈ	латиница латинская буква строчная заглавная | LATIN CAPITAL LETTER L WITH SMALL LETTER J
+3	ǉ	латиница латинская буква строчная | LATIN SMALL LETTER LJ
+3	Ǌ	латиница латинская буква заглавная | LATIN CAPITAL LETTER NJ
+3	ǋ	латиница латинская буква строчная заглавная | LATIN CAPITAL LETTER N WITH SMALL LETTER J
+3	ǌ	латиница латинская буква строчная | LATIN SMALL LETTER NJ
+3	Ǎ	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER A WITH CARON
+3	ǎ	латиница латинская буква строчная гачек | LATIN SMALL LETTER A WITH CARON
+3	Ǐ	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER I WITH CARON
+3	ǐ	латиница латинская буква строчная гачек | LATIN SMALL LETTER I WITH CARON
+3	Ǒ	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER O WITH CARON
+3	ǒ	латиница латинская буква строчная гачек | LATIN SMALL LETTER O WITH CARON
+3	Ǔ	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER U WITH CARON
+3	ǔ	латиница латинская буква строчная гачек | LATIN SMALL LETTER U WITH CARON
+3	Ǖ	латиница латинская буква умлаут заглавная макрон | LATIN CAPITAL LETTER U WITH DIAERESIS AND MACRON
+3	ǖ	латиница латинская буква умлаут строчная макрон | LATIN SMALL LETTER U WITH DIAERESIS AND MACRON
+3	Ǘ	латиница латинская буква акут ударение умлаут заглавная | LATIN CAPITAL LETTER U WITH DIAERESIS AND ACUTE
+3	ǘ	латиница латинская буква акут ударение умлаут строчная | LATIN SMALL LETTER U WITH DIAERESIS AND ACUTE
+3	Ǚ	латиница латинская буква умлаут заглавная гачек | LATIN CAPITAL LETTER U WITH DIAERESIS AND CARON
+3	ǚ	латиница латинская буква умлаут строчная гачек | LATIN SMALL LETTER U WITH DIAERESIS AND CARON
+3	Ǜ	латиница латинская буква гравис умлаут заглавная | LATIN CAPITAL LETTER U WITH DIAERESIS AND GRAVE
+3	ǜ	латиница латинская буква гравис умлаут строчная | LATIN SMALL LETTER U WITH DIAERESIS AND GRAVE
+3	ǝ	латиница латинская буква строчная | LATIN SMALL LETTER TURNED E
+3	Ǟ	латиница латинская буква умлаут заглавная макрон | LATIN CAPITAL LETTER A WITH DIAERESIS AND MACRON
+3	ǟ	латиница латинская буква умлаут строчная макрон | LATIN SMALL LETTER A WITH DIAERESIS AND MACRON
+3	Ǡ	латиница латинская буква заглавная макрон точка сверху | LATIN CAPITAL LETTER A WITH DOT ABOVE AND MACRON
+3	ǡ	латиница латинская буква строчная макрон точка сверху | LATIN SMALL LETTER A WITH DOT ABOVE AND MACRON
+3	Ǣ	латиница латинская буква заглавная макрон | LATIN CAPITAL LETTER AE WITH MACRON
+3	ǣ	латиница латинская буква строчная макрон | LATIN SMALL LETTER AE WITH MACRON
+3	Ǥ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER G WITH STROKE
+3	ǥ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER G WITH STROKE
+3	Ǧ	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER G WITH CARON
+3	ǧ	латиница латинская буква строчная гачек | LATIN SMALL LETTER G WITH CARON
+3	Ǩ	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER K WITH CARON
+3	ǩ	латиница латинская буква строчная гачек | LATIN SMALL LETTER K WITH CARON
+3	Ǫ	латиница латинская буква заглавная | LATIN CAPITAL LETTER O WITH OGONEK
+3	ǫ	латиница латинская буква строчная | LATIN SMALL LETTER O WITH OGONEK
+3	Ǭ	латиница латинская буква заглавная макрон | LATIN CAPITAL LETTER O WITH OGONEK AND MACRON
+3	ǭ	латиница латинская буква строчная макрон | LATIN SMALL LETTER O WITH OGONEK AND MACRON
+3	Ǯ	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER EZH WITH CARON
+3	ǯ	латиница латинская буква строчная гачек | LATIN SMALL LETTER EZH WITH CARON
+3	ǰ	латиница латинская буква строчная гачек | LATIN SMALL LETTER J WITH CARON
+3	Ǳ	латиница латинская буква заглавная | LATIN CAPITAL LETTER DZ
+3	ǲ	латиница латинская буква строчная заглавная | LATIN CAPITAL LETTER D WITH SMALL LETTER Z
+3	ǳ	латиница латинская буква строчная | LATIN SMALL LETTER DZ
+3	Ǵ	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER G WITH ACUTE
+3	ǵ	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER G WITH ACUTE
+3	Ƕ	латиница латинская буква заглавная | LATIN CAPITAL LETTER HWAIR
+3	Ƿ	латиница латинская буква заглавная | LATIN CAPITAL LETTER WYNN
+3	Ǹ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER N WITH GRAVE
+3	ǹ	латиница латинская буква гравис строчная | LATIN SMALL LETTER N WITH GRAVE
+3	Ǻ	латиница латинская буква акут ударение заглавная кольцо | LATIN CAPITAL LETTER A WITH RING ABOVE AND ACUTE
+3	ǻ	латиница латинская буква акут ударение строчная кольцо | LATIN SMALL LETTER A WITH RING ABOVE AND ACUTE
+3	Ǽ	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER AE WITH ACUTE
+3	ǽ	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER AE WITH ACUTE
+3	Ǿ	латиница латинская буква акут ударение заглавная перечёркнутая | LATIN CAPITAL LETTER O WITH STROKE AND ACUTE
+3	ǿ	латиница латинская буква акут ударение строчная перечёркнутая | LATIN SMALL LETTER O WITH STROKE AND ACUTE
+3	Ȁ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER A WITH DOUBLE GRAVE
+3	ȁ	латиница латинская буква гравис строчная | LATIN SMALL LETTER A WITH DOUBLE GRAVE
+3	Ȃ	латиница латинская буква заглавная | LATIN CAPITAL LETTER A WITH INVERTED BREVE
+3	ȃ	латиница латинская буква строчная | LATIN SMALL LETTER A WITH INVERTED BREVE
+3	Ȅ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER E WITH DOUBLE GRAVE
+3	ȅ	латиница латинская буква гравис строчная | LATIN SMALL LETTER E WITH DOUBLE GRAVE
+3	Ȇ	латиница латинская буква заглавная | LATIN CAPITAL LETTER E WITH INVERTED BREVE
+3	ȇ	латиница латинская буква строчная | LATIN SMALL LETTER E WITH INVERTED BREVE
+3	Ȉ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER I WITH DOUBLE GRAVE
+3	ȉ	латиница латинская буква гравис строчная | LATIN SMALL LETTER I WITH DOUBLE GRAVE
+3	Ȋ	латиница латинская буква заглавная | LATIN CAPITAL LETTER I WITH INVERTED BREVE
+3	ȋ	латиница латинская буква строчная | LATIN SMALL LETTER I WITH INVERTED BREVE
+3	Ȍ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER O WITH DOUBLE GRAVE
+3	ȍ	латиница латинская буква гравис строчная | LATIN SMALL LETTER O WITH DOUBLE GRAVE
+3	Ȏ	латиница латинская буква заглавная | LATIN CAPITAL LETTER O WITH INVERTED BREVE
+3	ȏ	латиница латинская буква строчная | LATIN SMALL LETTER O WITH INVERTED BREVE
+3	Ȑ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER R WITH DOUBLE GRAVE
+3	ȑ	латиница латинская буква гравис строчная | LATIN SMALL LETTER R WITH DOUBLE GRAVE
+3	Ȓ	латиница латинская буква заглавная | LATIN CAPITAL LETTER R WITH INVERTED BREVE
+3	ȓ	латиница латинская буква строчная | LATIN SMALL LETTER R WITH INVERTED BREVE
+3	Ȕ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER U WITH DOUBLE GRAVE
+3	ȕ	латиница латинская буква гравис строчная | LATIN SMALL LETTER U WITH DOUBLE GRAVE
+3	Ȗ	латиница латинская буква заглавная | LATIN CAPITAL LETTER U WITH INVERTED BREVE
+3	ȗ	латиница латинская буква строчная | LATIN SMALL LETTER U WITH INVERTED BREVE
+3	Ș	латиница латинская буква заглавная | LATIN CAPITAL LETTER S WITH COMMA BELOW
+3	ș	латиница латинская буква строчная | LATIN SMALL LETTER S WITH COMMA BELOW
+3	Ț	латиница латинская буква заглавная | LATIN CAPITAL LETTER T WITH COMMA BELOW
+3	ț	латиница латинская буква строчная | LATIN SMALL LETTER T WITH COMMA BELOW
+3	Ȝ	латиница латинская буква заглавная | LATIN CAPITAL LETTER YOGH
+3	ȝ	латиница латинская буква строчная | LATIN SMALL LETTER YOGH
+3	Ȟ	латиница латинская буква заглавная гачек | LATIN CAPITAL LETTER H WITH CARON
+3	ȟ	латиница латинская буква строчная гачек | LATIN SMALL LETTER H WITH CARON
+3	Ƞ	латиница латинская буква вправо направо заглавная | LATIN CAPITAL LETTER N WITH LONG RIGHT LEG
+3	ȡ	латиница латинская буква строчная | LATIN SMALL LETTER D WITH CURL
+3	Ȣ	латиница латинская буква заглавная | LATIN CAPITAL LETTER OU
+3	ȣ	латиница латинская буква строчная | LATIN SMALL LETTER OU
+3	Ȥ	латиница латинская буква заглавная | LATIN CAPITAL LETTER Z WITH HOOK
+3	ȥ	латиница латинская буква строчная | LATIN SMALL LETTER Z WITH HOOK
+3	Ȧ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER A WITH DOT ABOVE
+3	ȧ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER A WITH DOT ABOVE
+3	Ȩ	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER E WITH CEDILLA
+3	ȩ	латиница латинская буква седиль строчная | LATIN SMALL LETTER E WITH CEDILLA
+3	Ȫ	латиница латинская буква умлаут заглавная макрон | LATIN CAPITAL LETTER O WITH DIAERESIS AND MACRON
+3	ȫ	латиница латинская буква умлаут строчная макрон | LATIN SMALL LETTER O WITH DIAERESIS AND MACRON
+3	Ȭ	латиница латинская буква тильда заглавная макрон | LATIN CAPITAL LETTER O WITH TILDE AND MACRON
+3	ȭ	латиница латинская буква тильда строчная макрон | LATIN SMALL LETTER O WITH TILDE AND MACRON
+3	Ȯ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER O WITH DOT ABOVE
+3	ȯ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER O WITH DOT ABOVE
+3	Ȱ	латиница латинская буква заглавная макрон точка сверху | LATIN CAPITAL LETTER O WITH DOT ABOVE AND MACRON
+3	ȱ	латиница латинская буква строчная макрон точка сверху | LATIN SMALL LETTER O WITH DOT ABOVE AND MACRON
+3	Ȳ	латиница латинская буква заглавная макрон | LATIN CAPITAL LETTER Y WITH MACRON
+3	ȳ	латиница латинская буква строчная макрон | LATIN SMALL LETTER Y WITH MACRON
+3	ȴ	латиница латинская буква строчная | LATIN SMALL LETTER L WITH CURL
+3	ȵ	латиница латинская буква строчная | LATIN SMALL LETTER N WITH CURL
+3	ȶ	латиница латинская буква строчная | LATIN SMALL LETTER T WITH CURL
+3	ȷ	латиница латинская буква строчная | LATIN SMALL LETTER DOTLESS J
+3	ȸ	латиница латинская буква строчная | LATIN SMALL LETTER DB DIGRAPH
+3	ȹ	латиница латинская буква строчная | LATIN SMALL LETTER QP DIGRAPH
+3	Ⱥ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER A WITH STROKE
+3	Ȼ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER C WITH STROKE
+3	ȼ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER C WITH STROKE
+3	Ƚ	латиница латинская буква заглавная | LATIN CAPITAL LETTER L WITH BAR
+3	Ⱦ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER T WITH DIAGONAL STROKE
+3	ȿ	латиница латинская буква строчная | LATIN SMALL LETTER S WITH SWASH TAIL
+3	ɀ	латиница латинская буква строчная | LATIN SMALL LETTER Z WITH SWASH TAIL
+3	Ɂ	латиница латинская буква заглавная | LATIN CAPITAL LETTER GLOTTAL STOP
+3	ɂ	латиница латинская буква строчная | LATIN SMALL LETTER GLOTTAL STOP
+3	Ƀ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER B WITH STROKE
+3	Ʉ	латиница латинская буква заглавная | LATIN CAPITAL LETTER U BAR
+3	Ʌ	латиница латинская буква заглавная | LATIN CAPITAL LETTER TURNED V
+3	Ɇ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER E WITH STROKE
+3	ɇ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER E WITH STROKE
+3	Ɉ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER J WITH STROKE
+3	ɉ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER J WITH STROKE
+3	Ɋ	латиница латинская буква заглавная | LATIN CAPITAL LETTER SMALL Q WITH HOOK TAIL
+3	ɋ	латиница латинская буква строчная | LATIN SMALL LETTER Q WITH HOOK TAIL
+3	Ɍ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER R WITH STROKE
+3	ɍ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER R WITH STROKE
+3	Ɏ	латиница латинская буква заглавная перечёркнутая | LATIN CAPITAL LETTER Y WITH STROKE
+3	ɏ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER Y WITH STROKE
+3	Ḁ	латиница латинская буква заглавная | LATIN CAPITAL LETTER A WITH RING BELOW
+3	ḁ	латиница латинская буква строчная | LATIN SMALL LETTER A WITH RING BELOW
+3	Ḃ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER B WITH DOT ABOVE
+3	ḃ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER B WITH DOT ABOVE
+3	Ḅ	латиница латинская буква заглавная | LATIN CAPITAL LETTER B WITH DOT BELOW
+3	ḅ	латиница латинская буква строчная | LATIN SMALL LETTER B WITH DOT BELOW
+3	Ḇ	латиница латинская буква заглавная | LATIN CAPITAL LETTER B WITH LINE BELOW
+3	ḇ	латиница латинская буква строчная | LATIN SMALL LETTER B WITH LINE BELOW
+3	Ḉ	латиница латинская буква акут ударение седиль заглавная | LATIN CAPITAL LETTER C WITH CEDILLA AND ACUTE
+3	ḉ	латиница латинская буква акут ударение седиль строчная | LATIN SMALL LETTER C WITH CEDILLA AND ACUTE
+3	Ḋ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER D WITH DOT ABOVE
+3	ḋ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER D WITH DOT ABOVE
+3	Ḍ	латиница латинская буква заглавная | LATIN CAPITAL LETTER D WITH DOT BELOW
+3	ḍ	латиница латинская буква строчная | LATIN SMALL LETTER D WITH DOT BELOW
+3	Ḏ	латиница латинская буква заглавная | LATIN CAPITAL LETTER D WITH LINE BELOW
+3	ḏ	латиница латинская буква строчная | LATIN SMALL LETTER D WITH LINE BELOW
+3	Ḑ	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER D WITH CEDILLA
+3	ḑ	латиница латинская буква седиль строчная | LATIN SMALL LETTER D WITH CEDILLA
+3	Ḓ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER D WITH CIRCUMFLEX BELOW
+3	ḓ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER D WITH CIRCUMFLEX BELOW
+3	Ḕ	латиница латинская буква гравис заглавная макрон | LATIN CAPITAL LETTER E WITH MACRON AND GRAVE
+3	ḕ	латиница латинская буква гравис строчная макрон | LATIN SMALL LETTER E WITH MACRON AND GRAVE
+3	Ḗ	латиница латинская буква акут ударение заглавная макрон | LATIN CAPITAL LETTER E WITH MACRON AND ACUTE
+3	ḗ	латиница латинская буква акут ударение строчная макрон | LATIN SMALL LETTER E WITH MACRON AND ACUTE
+3	Ḙ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER E WITH CIRCUMFLEX BELOW
+3	ḙ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER E WITH CIRCUMFLEX BELOW
+3	Ḛ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER E WITH TILDE BELOW
+3	ḛ	латиница латинская буква тильда строчная | LATIN SMALL LETTER E WITH TILDE BELOW
+3	Ḝ	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER E WITH CEDILLA AND BREVE
+3	ḝ	латиница латинская буква седиль строчная | LATIN SMALL LETTER E WITH CEDILLA AND BREVE
+3	Ḟ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER F WITH DOT ABOVE
+3	ḟ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER F WITH DOT ABOVE
+3	Ḡ	латиница латинская буква заглавная макрон | LATIN CAPITAL LETTER G WITH MACRON
+3	ḡ	латиница латинская буква строчная макрон | LATIN SMALL LETTER G WITH MACRON
+3	Ḣ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER H WITH DOT ABOVE
+3	ḣ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER H WITH DOT ABOVE
+3	Ḥ	латиница латинская буква заглавная | LATIN CAPITAL LETTER H WITH DOT BELOW
+3	ḥ	латиница латинская буква строчная | LATIN SMALL LETTER H WITH DOT BELOW
+3	Ḧ	латиница латинская буква умлаут заглавная | LATIN CAPITAL LETTER H WITH DIAERESIS
+3	ḧ	латиница латинская буква умлаут строчная | LATIN SMALL LETTER H WITH DIAERESIS
+3	Ḩ	латиница латинская буква седиль заглавная | LATIN CAPITAL LETTER H WITH CEDILLA
+3	ḩ	латиница латинская буква седиль строчная | LATIN SMALL LETTER H WITH CEDILLA
+3	Ḫ	латиница латинская буква заглавная | LATIN CAPITAL LETTER H WITH BREVE BELOW
+3	ḫ	латиница латинская буква строчная | LATIN SMALL LETTER H WITH BREVE BELOW
+3	Ḭ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER I WITH TILDE BELOW
+3	ḭ	латиница латинская буква тильда строчная | LATIN SMALL LETTER I WITH TILDE BELOW
+3	Ḯ	латиница латинская буква акут ударение умлаут заглавная | LATIN CAPITAL LETTER I WITH DIAERESIS AND ACUTE
+3	ḯ	латиница латинская буква акут ударение умлаут строчная | LATIN SMALL LETTER I WITH DIAERESIS AND ACUTE
+3	Ḱ	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER K WITH ACUTE
+3	ḱ	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER K WITH ACUTE
+3	Ḳ	латиница латинская буква заглавная | LATIN CAPITAL LETTER K WITH DOT BELOW
+3	ḳ	латиница латинская буква строчная | LATIN SMALL LETTER K WITH DOT BELOW
+3	Ḵ	латиница латинская буква заглавная | LATIN CAPITAL LETTER K WITH LINE BELOW
+3	ḵ	латиница латинская буква строчная | LATIN SMALL LETTER K WITH LINE BELOW
+3	Ḷ	латиница латинская буква заглавная | LATIN CAPITAL LETTER L WITH DOT BELOW
+3	ḷ	латиница латинская буква строчная | LATIN SMALL LETTER L WITH DOT BELOW
+3	Ḹ	латиница латинская буква заглавная макрон | LATIN CAPITAL LETTER L WITH DOT BELOW AND MACRON
+3	ḹ	латиница латинская буква строчная макрон | LATIN SMALL LETTER L WITH DOT BELOW AND MACRON
+3	Ḻ	латиница латинская буква заглавная | LATIN CAPITAL LETTER L WITH LINE BELOW
+3	ḻ	латиница латинская буква строчная | LATIN SMALL LETTER L WITH LINE BELOW
+3	Ḽ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER L WITH CIRCUMFLEX BELOW
+3	ḽ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER L WITH CIRCUMFLEX BELOW
+3	Ḿ	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER M WITH ACUTE
+3	ḿ	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER M WITH ACUTE
+3	Ṁ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER M WITH DOT ABOVE
+3	ṁ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER M WITH DOT ABOVE
+3	Ṃ	латиница латинская буква заглавная | LATIN CAPITAL LETTER M WITH DOT BELOW
+3	ṃ	латиница латинская буква строчная | LATIN SMALL LETTER M WITH DOT BELOW
+3	Ṅ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER N WITH DOT ABOVE
+3	ṅ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER N WITH DOT ABOVE
+3	Ṇ	латиница латинская буква заглавная | LATIN CAPITAL LETTER N WITH DOT BELOW
+3	ṇ	латиница латинская буква строчная | LATIN SMALL LETTER N WITH DOT BELOW
+3	Ṉ	латиница латинская буква заглавная | LATIN CAPITAL LETTER N WITH LINE BELOW
+3	ṉ	латиница латинская буква строчная | LATIN SMALL LETTER N WITH LINE BELOW
+3	Ṋ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER N WITH CIRCUMFLEX BELOW
+3	ṋ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER N WITH CIRCUMFLEX BELOW
+3	Ṍ	латиница латинская буква акут ударение тильда заглавная | LATIN CAPITAL LETTER O WITH TILDE AND ACUTE
+3	ṍ	латиница латинская буква акут ударение тильда строчная | LATIN SMALL LETTER O WITH TILDE AND ACUTE
+3	Ṏ	латиница латинская буква умлаут тильда заглавная | LATIN CAPITAL LETTER O WITH TILDE AND DIAERESIS
+3	ṏ	латиница латинская буква умлаут тильда строчная | LATIN SMALL LETTER O WITH TILDE AND DIAERESIS
+3	Ṑ	латиница латинская буква гравис заглавная макрон | LATIN CAPITAL LETTER O WITH MACRON AND GRAVE
+3	ṑ	латиница латинская буква гравис строчная макрон | LATIN SMALL LETTER O WITH MACRON AND GRAVE
+3	Ṓ	латиница латинская буква акут ударение заглавная макрон | LATIN CAPITAL LETTER O WITH MACRON AND ACUTE
+3	ṓ	латиница латинская буква акут ударение строчная макрон | LATIN SMALL LETTER O WITH MACRON AND ACUTE
+3	Ṕ	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER P WITH ACUTE
+3	ṕ	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER P WITH ACUTE
+3	Ṗ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER P WITH DOT ABOVE
+3	ṗ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER P WITH DOT ABOVE
+3	Ṙ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER R WITH DOT ABOVE
+3	ṙ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER R WITH DOT ABOVE
+3	Ṛ	латиница латинская буква заглавная | LATIN CAPITAL LETTER R WITH DOT BELOW
+3	ṛ	латиница латинская буква строчная | LATIN SMALL LETTER R WITH DOT BELOW
+3	Ṝ	латиница латинская буква заглавная макрон | LATIN CAPITAL LETTER R WITH DOT BELOW AND MACRON
+3	ṝ	латиница латинская буква строчная макрон | LATIN SMALL LETTER R WITH DOT BELOW AND MACRON
+3	Ṟ	латиница латинская буква заглавная | LATIN CAPITAL LETTER R WITH LINE BELOW
+3	ṟ	латиница латинская буква строчная | LATIN SMALL LETTER R WITH LINE BELOW
+3	Ṡ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER S WITH DOT ABOVE
+3	ṡ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER S WITH DOT ABOVE
+3	Ṣ	латиница латинская буква заглавная | LATIN CAPITAL LETTER S WITH DOT BELOW
+3	ṣ	латиница латинская буква строчная | LATIN SMALL LETTER S WITH DOT BELOW
+3	Ṥ	латиница латинская буква акут ударение заглавная точка сверху | LATIN CAPITAL LETTER S WITH ACUTE AND DOT ABOVE
+3	ṥ	латиница латинская буква акут ударение строчная точка сверху | LATIN SMALL LETTER S WITH ACUTE AND DOT ABOVE
+3	Ṧ	латиница латинская буква заглавная гачек точка сверху | LATIN CAPITAL LETTER S WITH CARON AND DOT ABOVE
+3	ṧ	латиница латинская буква строчная гачек точка сверху | LATIN SMALL LETTER S WITH CARON AND DOT ABOVE
+3	Ṩ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER S WITH DOT BELOW AND DOT ABOVE
+3	ṩ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER S WITH DOT BELOW AND DOT ABOVE
+3	Ṫ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER T WITH DOT ABOVE
+3	ṫ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER T WITH DOT ABOVE
+3	Ṭ	латиница латинская буква заглавная | LATIN CAPITAL LETTER T WITH DOT BELOW
+3	ṭ	латиница латинская буква строчная | LATIN SMALL LETTER T WITH DOT BELOW
+3	Ṯ	латиница латинская буква заглавная | LATIN CAPITAL LETTER T WITH LINE BELOW
+3	ṯ	латиница латинская буква строчная | LATIN SMALL LETTER T WITH LINE BELOW
+3	Ṱ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER T WITH CIRCUMFLEX BELOW
+3	ṱ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER T WITH CIRCUMFLEX BELOW
+3	Ṳ	латиница латинская буква умлаут заглавная | LATIN CAPITAL LETTER U WITH DIAERESIS BELOW
+3	ṳ	латиница латинская буква умлаут строчная | LATIN SMALL LETTER U WITH DIAERESIS BELOW
+3	Ṵ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER U WITH TILDE BELOW
+3	ṵ	латиница латинская буква тильда строчная | LATIN SMALL LETTER U WITH TILDE BELOW
+3	Ṷ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER U WITH CIRCUMFLEX BELOW
+3	ṷ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER U WITH CIRCUMFLEX BELOW
+3	Ṹ	латиница латинская буква акут ударение тильда заглавная | LATIN CAPITAL LETTER U WITH TILDE AND ACUTE
+3	ṹ	латиница латинская буква акут ударение тильда строчная | LATIN SMALL LETTER U WITH TILDE AND ACUTE
+3	Ṻ	латиница латинская буква умлаут заглавная макрон | LATIN CAPITAL LETTER U WITH MACRON AND DIAERESIS
+3	ṻ	латиница латинская буква умлаут строчная макрон | LATIN SMALL LETTER U WITH MACRON AND DIAERESIS
+3	Ṽ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER V WITH TILDE
+3	ṽ	латиница латинская буква тильда строчная | LATIN SMALL LETTER V WITH TILDE
+3	Ṿ	латиница латинская буква заглавная | LATIN CAPITAL LETTER V WITH DOT BELOW
+3	ṿ	латиница латинская буква строчная | LATIN SMALL LETTER V WITH DOT BELOW
+3	Ẁ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER W WITH GRAVE
+3	ẁ	латиница латинская буква гравис строчная | LATIN SMALL LETTER W WITH GRAVE
+3	Ẃ	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER W WITH ACUTE
+3	ẃ	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER W WITH ACUTE
+3	Ẅ	латиница латинская буква умлаут заглавная | LATIN CAPITAL LETTER W WITH DIAERESIS
+3	ẅ	латиница латинская буква умлаут строчная | LATIN SMALL LETTER W WITH DIAERESIS
+3	Ẇ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER W WITH DOT ABOVE
+3	ẇ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER W WITH DOT ABOVE
+3	Ẉ	латиница латинская буква заглавная | LATIN CAPITAL LETTER W WITH DOT BELOW
+3	ẉ	латиница латинская буква строчная | LATIN SMALL LETTER W WITH DOT BELOW
+3	Ẋ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER X WITH DOT ABOVE
+3	ẋ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER X WITH DOT ABOVE
+3	Ẍ	латиница латинская буква умлаут заглавная | LATIN CAPITAL LETTER X WITH DIAERESIS
+3	ẍ	латиница латинская буква умлаут строчная | LATIN SMALL LETTER X WITH DIAERESIS
+3	Ẏ	латиница латинская буква заглавная точка сверху | LATIN CAPITAL LETTER Y WITH DOT ABOVE
+3	ẏ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER Y WITH DOT ABOVE
+3	Ẑ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER Z WITH CIRCUMFLEX
+3	ẑ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER Z WITH CIRCUMFLEX
+3	Ẓ	латиница латинская буква заглавная | LATIN CAPITAL LETTER Z WITH DOT BELOW
+3	ẓ	латиница латинская буква строчная | LATIN SMALL LETTER Z WITH DOT BELOW
+3	Ẕ	латиница латинская буква заглавная | LATIN CAPITAL LETTER Z WITH LINE BELOW
+3	ẕ	латиница латинская буква строчная | LATIN SMALL LETTER Z WITH LINE BELOW
+3	ẖ	латиница латинская буква строчная | LATIN SMALL LETTER H WITH LINE BELOW
+3	ẗ	латиница латинская буква умлаут строчная | LATIN SMALL LETTER T WITH DIAERESIS
+3	ẘ	латиница латинская буква строчная кольцо | LATIN SMALL LETTER W WITH RING ABOVE
+3	ẙ	латиница латинская буква строчная кольцо | LATIN SMALL LETTER Y WITH RING ABOVE
+3	ẚ	латиница латинская буква вправо направо строчная | LATIN SMALL LETTER A WITH RIGHT HALF RING
+3	ẛ	латиница латинская буква строчная точка сверху | LATIN SMALL LETTER LONG S WITH DOT ABOVE
+3	ẜ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER LONG S WITH DIAGONAL STROKE
+3	ẝ	латиница латинская буква строчная перечёркнутая | LATIN SMALL LETTER LONG S WITH HIGH STROKE
+3	ẞ	латиница латинская буква заглавная | LATIN CAPITAL LETTER SHARP S
+3	ẟ	латиница латинская буква строчная | LATIN SMALL LETTER DELTA
+3	Ạ	латиница латинская буква заглавная | LATIN CAPITAL LETTER A WITH DOT BELOW
+3	ạ	латиница латинская буква строчная | LATIN SMALL LETTER A WITH DOT BELOW
+3	Ả	латиница латинская буква заглавная | LATIN CAPITAL LETTER A WITH HOOK ABOVE
+3	ả	латиница латинская буква строчная | LATIN SMALL LETTER A WITH HOOK ABOVE
+3	Ấ	латиница латинская буква акут ударение циркумфлекс заглавная | LATIN CAPITAL LETTER A WITH CIRCUMFLEX AND ACUTE
+3	ấ	латиница латинская буква акут ударение циркумфлекс строчная | LATIN SMALL LETTER A WITH CIRCUMFLEX AND ACUTE
+3	Ầ	латиница латинская буква гравис циркумфлекс заглавная | LATIN CAPITAL LETTER A WITH CIRCUMFLEX AND GRAVE
+3	ầ	латиница латинская буква гравис циркумфлекс строчная | LATIN SMALL LETTER A WITH CIRCUMFLEX AND GRAVE
+3	Ẩ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER A WITH CIRCUMFLEX AND HOOK ABOVE
+3	ẩ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER A WITH CIRCUMFLEX AND HOOK ABOVE
+3	Ẫ	латиница латинская буква тильда циркумфлекс заглавная | LATIN CAPITAL LETTER A WITH CIRCUMFLEX AND TILDE
+3	ẫ	латиница латинская буква тильда циркумфлекс строчная | LATIN SMALL LETTER A WITH CIRCUMFLEX AND TILDE
+3	Ậ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER A WITH CIRCUMFLEX AND DOT BELOW
+3	ậ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER A WITH CIRCUMFLEX AND DOT BELOW
+3	Ắ	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER A WITH BREVE AND ACUTE
+3	ắ	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER A WITH BREVE AND ACUTE
+3	Ằ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER A WITH BREVE AND GRAVE
+3	ằ	латиница латинская буква гравис строчная | LATIN SMALL LETTER A WITH BREVE AND GRAVE
+3	Ẳ	латиница латинская буква заглавная | LATIN CAPITAL LETTER A WITH BREVE AND HOOK ABOVE
+3	ẳ	латиница латинская буква строчная | LATIN SMALL LETTER A WITH BREVE AND HOOK ABOVE
+3	Ẵ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER A WITH BREVE AND TILDE
+3	ẵ	латиница латинская буква тильда строчная | LATIN SMALL LETTER A WITH BREVE AND TILDE
+3	Ặ	латиница латинская буква заглавная | LATIN CAPITAL LETTER A WITH BREVE AND DOT BELOW
+3	ặ	латиница латинская буква строчная | LATIN SMALL LETTER A WITH BREVE AND DOT BELOW
+3	Ẹ	латиница латинская буква заглавная | LATIN CAPITAL LETTER E WITH DOT BELOW
+3	ẹ	латиница латинская буква строчная | LATIN SMALL LETTER E WITH DOT BELOW
+3	Ẻ	латиница латинская буква заглавная | LATIN CAPITAL LETTER E WITH HOOK ABOVE
+3	ẻ	латиница латинская буква строчная | LATIN SMALL LETTER E WITH HOOK ABOVE
+3	Ẽ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER E WITH TILDE
+3	ẽ	латиница латинская буква тильда строчная | LATIN SMALL LETTER E WITH TILDE
+3	Ế	латиница латинская буква акут ударение циркумфлекс заглавная | LATIN CAPITAL LETTER E WITH CIRCUMFLEX AND ACUTE
+3	ế	латиница латинская буква акут ударение циркумфлекс строчная | LATIN SMALL LETTER E WITH CIRCUMFLEX AND ACUTE
+3	Ề	латиница латинская буква гравис циркумфлекс заглавная | LATIN CAPITAL LETTER E WITH CIRCUMFLEX AND GRAVE
+3	ề	латиница латинская буква гравис циркумфлекс строчная | LATIN SMALL LETTER E WITH CIRCUMFLEX AND GRAVE
+3	Ể	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER E WITH CIRCUMFLEX AND HOOK ABOVE
+3	ể	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER E WITH CIRCUMFLEX AND HOOK ABOVE
+3	Ễ	латиница латинская буква тильда циркумфлекс заглавная | LATIN CAPITAL LETTER E WITH CIRCUMFLEX AND TILDE
+3	ễ	латиница латинская буква тильда циркумфлекс строчная | LATIN SMALL LETTER E WITH CIRCUMFLEX AND TILDE
+3	Ệ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER E WITH CIRCUMFLEX AND DOT BELOW
+3	ệ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER E WITH CIRCUMFLEX AND DOT BELOW
+3	Ỉ	латиница латинская буква заглавная | LATIN CAPITAL LETTER I WITH HOOK ABOVE
+3	ỉ	латиница латинская буква строчная | LATIN SMALL LETTER I WITH HOOK ABOVE
+3	Ị	латиница латинская буква заглавная | LATIN CAPITAL LETTER I WITH DOT BELOW
+3	ị	латиница латинская буква строчная | LATIN SMALL LETTER I WITH DOT BELOW
+3	Ọ	латиница латинская буква заглавная | LATIN CAPITAL LETTER O WITH DOT BELOW
+3	ọ	латиница латинская буква строчная | LATIN SMALL LETTER O WITH DOT BELOW
+3	Ỏ	латиница латинская буква заглавная | LATIN CAPITAL LETTER O WITH HOOK ABOVE
+3	ỏ	латиница латинская буква строчная | LATIN SMALL LETTER O WITH HOOK ABOVE
+3	Ố	латиница латинская буква акут ударение циркумфлекс заглавная | LATIN CAPITAL LETTER O WITH CIRCUMFLEX AND ACUTE
+3	ố	латиница латинская буква акут ударение циркумфлекс строчная | LATIN SMALL LETTER O WITH CIRCUMFLEX AND ACUTE
+3	Ồ	латиница латинская буква гравис циркумфлекс заглавная | LATIN CAPITAL LETTER O WITH CIRCUMFLEX AND GRAVE
+3	ồ	латиница латинская буква гравис циркумфлекс строчная | LATIN SMALL LETTER O WITH CIRCUMFLEX AND GRAVE
+3	Ổ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER O WITH CIRCUMFLEX AND HOOK ABOVE
+3	ổ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER O WITH CIRCUMFLEX AND HOOK ABOVE
+3	Ỗ	латиница латинская буква тильда циркумфлекс заглавная | LATIN CAPITAL LETTER O WITH CIRCUMFLEX AND TILDE
+3	ỗ	латиница латинская буква тильда циркумфлекс строчная | LATIN SMALL LETTER O WITH CIRCUMFLEX AND TILDE
+3	Ộ	латиница латинская буква циркумфлекс заглавная | LATIN CAPITAL LETTER O WITH CIRCUMFLEX AND DOT BELOW
+3	ộ	латиница латинская буква циркумфлекс строчная | LATIN SMALL LETTER O WITH CIRCUMFLEX AND DOT BELOW
+3	Ớ	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER O WITH HORN AND ACUTE
+3	ớ	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER O WITH HORN AND ACUTE
+3	Ờ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER O WITH HORN AND GRAVE
+3	ờ	латиница латинская буква гравис строчная | LATIN SMALL LETTER O WITH HORN AND GRAVE
+3	Ở	латиница латинская буква заглавная | LATIN CAPITAL LETTER O WITH HORN AND HOOK ABOVE
+3	ở	латиница латинская буква строчная | LATIN SMALL LETTER O WITH HORN AND HOOK ABOVE
+3	Ỡ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER O WITH HORN AND TILDE
+3	ỡ	латиница латинская буква тильда строчная | LATIN SMALL LETTER O WITH HORN AND TILDE
+3	Ợ	латиница латинская буква заглавная | LATIN CAPITAL LETTER O WITH HORN AND DOT BELOW
+3	ợ	латиница латинская буква строчная | LATIN SMALL LETTER O WITH HORN AND DOT BELOW
+3	Ụ	латиница латинская буква заглавная | LATIN CAPITAL LETTER U WITH DOT BELOW
+3	ụ	латиница латинская буква строчная | LATIN SMALL LETTER U WITH DOT BELOW
+3	Ủ	латиница латинская буква заглавная | LATIN CAPITAL LETTER U WITH HOOK ABOVE
+3	ủ	латиница латинская буква строчная | LATIN SMALL LETTER U WITH HOOK ABOVE
+3	Ứ	латиница латинская буква акут ударение заглавная | LATIN CAPITAL LETTER U WITH HORN AND ACUTE
+3	ứ	латиница латинская буква акут ударение строчная | LATIN SMALL LETTER U WITH HORN AND ACUTE
+3	Ừ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER U WITH HORN AND GRAVE
+3	ừ	латиница латинская буква гравис строчная | LATIN SMALL LETTER U WITH HORN AND GRAVE
+3	Ử	латиница латинская буква заглавная | LATIN CAPITAL LETTER U WITH HORN AND HOOK ABOVE
+3	ử	латиница латинская буква строчная | LATIN SMALL LETTER U WITH HORN AND HOOK ABOVE
+3	Ữ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER U WITH HORN AND TILDE
+3	ữ	латиница латинская буква тильда строчная | LATIN SMALL LETTER U WITH HORN AND TILDE
+3	Ự	латиница латинская буква заглавная | LATIN CAPITAL LETTER U WITH HORN AND DOT BELOW
+3	ự	латиница латинская буква строчная | LATIN SMALL LETTER U WITH HORN AND DOT BELOW
+3	Ỳ	латиница латинская буква гравис заглавная | LATIN CAPITAL LETTER Y WITH GRAVE
+3	ỳ	латиница латинская буква гравис строчная | LATIN SMALL LETTER Y WITH GRAVE
+3	Ỵ	латиница латинская буква заглавная | LATIN CAPITAL LETTER Y WITH DOT BELOW
+3	ỵ	латиница латинская буква строчная | LATIN SMALL LETTER Y WITH DOT BELOW
+3	Ỷ	латиница латинская буква заглавная | LATIN CAPITAL LETTER Y WITH HOOK ABOVE
+3	ỷ	латиница латинская буква строчная | LATIN SMALL LETTER Y WITH HOOK ABOVE
+3	Ỹ	латиница латинская буква тильда заглавная | LATIN CAPITAL LETTER Y WITH TILDE
+3	ỹ	латиница латинская буква тильда строчная | LATIN SMALL LETTER Y WITH TILDE
+3	Ỻ	латиница латинская буква заглавная | LATIN CAPITAL LETTER MIDDLE-WELSH LL
+3	ỻ	латиница латинская буква строчная | LATIN SMALL LETTER MIDDLE-WELSH LL
+3	Ỽ	латиница латинская буква заглавная | LATIN CAPITAL LETTER MIDDLE-WELSH V
+3	ỽ	латиница латинская буква строчная | LATIN SMALL LETTER MIDDLE-WELSH V
+3	Ỿ	латиница латинская буква заглавная | LATIN CAPITAL LETTER Y WITH LOOP
+3	ỿ	латиница латинская буква строчная | LATIN SMALL LETTER Y WITH LOOP
+7	Α	греческая буква альфа заглавная | GREEK CAPITAL LETTER ALPHA
+7	α	греческая буква альфа строчная | GREEK SMALL LETTER ALPHA
+7	Β	греческая буква бета заглавная | GREEK CAPITAL LETTER BETA
+7	β	греческая буква бета строчная | GREEK SMALL LETTER BETA
+7	Γ	греческая буква гамма заглавная | GREEK CAPITAL LETTER GAMMA
+7	γ	греческая буква гамма строчная | GREEK SMALL LETTER GAMMA
+7	Δ	греческая буква дельта заглавная | GREEK CAPITAL LETTER DELTA
+7	δ	греческая буква дельта строчная | GREEK SMALL LETTER DELTA
+7	Ε	греческая буква эпсилон заглавная | GREEK CAPITAL LETTER EPSILON
+7	ε	греческая буква эпсилон строчная | GREEK SMALL LETTER EPSILON
+7	Ζ	греческая буква дзета заглавная | GREEK CAPITAL LETTER ZETA
+7	ζ	греческая буква дзета строчная | GREEK SMALL LETTER ZETA
+7	Η	греческая буква эта заглавная | GREEK CAPITAL LETTER ETA
+7	η	греческая буква эта строчная | GREEK SMALL LETTER ETA
+7	Θ	греческая буква тета заглавная | GREEK CAPITAL LETTER THETA
+7	θ	греческая буква тета строчная | GREEK SMALL LETTER THETA
+7	Ι	греческая буква йота заглавная | GREEK CAPITAL LETTER IOTA
+7	ι	греческая буква йота строчная | GREEK SMALL LETTER IOTA
+7	Κ	греческая буква каппа заглавная | GREEK CAPITAL LETTER KAPPA
+7	κ	греческая буква каппа строчная | GREEK SMALL LETTER KAPPA
+7	Λ	греческая буква лямбда заглавная | GREEK CAPITAL LETTER LAMDA
+7	λ	греческая буква лямбда строчная | GREEK SMALL LETTER LAMDA
+7	Μ	греческая буква мю заглавная | GREEK CAPITAL LETTER MU
+7	μ	греческая буква мю строчная | GREEK SMALL LETTER MU
+7	Ν	греческая буква ню заглавная | GREEK CAPITAL LETTER NU
+7	ν	греческая буква ню строчная | GREEK SMALL LETTER NU
+7	Ξ	греческая буква кси заглавная | GREEK CAPITAL LETTER XI
+7	ξ	греческая буква кси строчная | GREEK SMALL LETTER XI
+7	Ο	греческая буква омикрон заглавная | GREEK CAPITAL LETTER OMICRON
+7	ο	греческая буква омикрон строчная | GREEK SMALL LETTER OMICRON
+7	Π	греческая буква пи заглавная | GREEK CAPITAL LETTER PI
+7	π	греческая буква пи строчная | GREEK SMALL LETTER PI
+7	Ρ	греческая буква ро заглавная | GREEK CAPITAL LETTER RHO
+7	ρ	греческая буква ро строчная | GREEK SMALL LETTER RHO
+7	Σ	греческая буква сигма заглавная | GREEK CAPITAL LETTER SIGMA
+7	σ	греческая буква сигма строчная | GREEK SMALL LETTER SIGMA
+7	Τ	греческая буква тау заглавная | GREEK CAPITAL LETTER TAU
+7	τ	греческая буква тау строчная | GREEK SMALL LETTER TAU
+7	Υ	греческая буква ипсилон заглавная | GREEK CAPITAL LETTER UPSILON
+7	υ	греческая буква ипсилон строчная | GREEK SMALL LETTER UPSILON
+7	Φ	греческая буква фи заглавная | GREEK CAPITAL LETTER PHI
+7	φ	греческая буква фи строчная | GREEK SMALL LETTER PHI
+7	Χ	греческая буква хи заглавная | GREEK CAPITAL LETTER CHI
+7	χ	греческая буква хи строчная | GREEK SMALL LETTER CHI
+7	Ψ	греческая буква пси заглавная | GREEK CAPITAL LETTER PSI
+7	ψ	греческая буква пси строчная | GREEK SMALL LETTER PSI
+7	Ω	греческая буква омега заглавная | GREEK CAPITAL LETTER OMEGA
+7	ω	греческая буква омега строчная | GREEK SMALL LETTER OMEGA
+7	ς	греческая буква сигма конечная строчная | GREEK SMALL LETTER FINAL SIGMA
