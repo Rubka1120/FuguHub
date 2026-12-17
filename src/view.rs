@@ -15,10 +15,19 @@ use cosmic::iced::{
 };
 
 type El<'a> = Element<'a, Msg>;
-const WHITE: Color = Color::from_rgb(0.98, 0.96, 1.);
-const MUTED: Color = Color::from_rgb(0.79, 0.74, 0.86);
-const ACCENT: Color = Color::from_rgb(0.85, 0.74, 1.);
-const WARN: Color = Color::from_rgb(1., 0.65, 0.64);
+use crate::appearance::{Mode, link, mix, muted};
+fn card_color(theme: &iced::Theme) -> Color {
+    let p = theme.palette();
+    mix(
+        p.background,
+        if p.text.r > 0.5 {
+            Color::BLACK
+        } else {
+            Color::WHITE
+        },
+        0.45,
+    )
+}
 fn bg(color: Color, r: f32) -> w::container::Style {
     w::container::Style {
         background: Some(color.into()),
@@ -26,8 +35,8 @@ fn bg(color: Color, r: f32) -> w::container::Style {
         ..Default::default()
     }
 }
-fn panel(_: &iced::Theme) -> w::container::Style {
-    bg(Color::from_rgba(0., 0., 0., 0.32), 12.)
+fn panel(theme: &iced::Theme) -> w::container::Style {
+    bg(card_color(theme).scale_alpha(0.82), 12.)
 }
 fn title<'a>(s: impl Into<String>) -> El<'a> {
     text(s.into())
@@ -48,7 +57,7 @@ fn line<'a>(s: &'a str) -> w::Text<'a> {
 fn action<'a>(child: impl Into<El<'a>>, msg: Msg, on: bool) -> w::Button<'a, Msg> {
     button(child)
         .padding([3, 8])
-        .style(move |_, status| {
+        .style(move |theme, status| {
             let alpha = match status {
                 w::button::Status::Pressed => 0.34,
                 w::button::Status::Hovered => 0.24,
@@ -56,10 +65,10 @@ fn action<'a>(child: impl Into<El<'a>>, msg: Msg, on: bool) -> w::Button<'a, Msg
                 _ => 0.,
             };
             w::button::Style {
-                background: Some(Color::from_rgba(0.85, 0.69, 1., alpha).into()),
+                background: Some(theme.palette().primary.scale_alpha(alpha).into()),
                 border: Border::default().rounded(11.),
                 border_radius: 11.into(),
-                text_color: WHITE,
+                text_color: theme.palette().text,
                 ..Default::default()
             }
         })
@@ -142,12 +151,22 @@ impl Hub {
         }
         let mut body = w::Column::new().spacing(7).width(Fill).height(Fill);
         body = body.push(
-            container(container(space().width(30).height(2)).style(|_| bg(WHITE, 1.)))
-                .center_x(Fill)
-                .center_y(18),
+            container(
+                container(space().width(30).height(2))
+                    .style(|t: &iced::Theme| bg(t.palette().text, 1.)),
+            )
+            .center_x(Fill)
+            .center_y(18),
         );
         if !self.error.is_empty() {
-            body = body.push(action(line(&self.error).color(WARN), Msg::Dismiss, false).width(Fill))
+            body = body.push(
+                action(
+                    line(&self.error).color(self.theme.palette().danger),
+                    Msg::Dismiss,
+                    false,
+                )
+                .width(Fill),
+            )
         }
         if self.page == Page::Main {
             let mut tabs = w::Row::new().spacing(2);
@@ -170,7 +189,8 @@ impl Hub {
                 row![
                     btn(tr("Отмена", "Cancel"), Msg::Back),
                     action(
-                        text(tr("Очистить историю", "Clear history")).color(WARN),
+                        text(tr("Очистить историю", "Clear history"))
+                            .color(self.theme.palette().danger),
                         Msg::Clear,
                         true
                     )
@@ -191,7 +211,7 @@ impl Hub {
             .width(WIDTH)
             .height(HEIGHT)
             .clip(true)
-            .style(move |_| bg(Color::from_rgba(0.102, 0.041, 0.15, opacity), 17.));
+            .style(move |t: &iced::Theme| bg(t.palette().background.scale_alpha(opacity), 17.));
         let mut layers = stack([
             curtain(Msg::Close),
             at(opaque(surface), self.pos.x, self.pos.y),
@@ -216,9 +236,9 @@ impl Hub {
                 }
                 rows = rows.push(line);
             }
-            let panel = container(rows).width(300).padding(6).style(|_| {
-                let mut s = bg(Color::from_rgb(0.19, 0.12, 0.25), 14.);
-                s.border = s.border.width(1.).color(MUTED);
+            let panel = container(rows).width(300).padding(6).style(|t| {
+                let mut s = bg(card_color(t), 14.);
+                s.border = s.border.width(1.).color(muted(t));
                 s
             });
             let h = 44. * p.len().div_ceil(6) as f32 + 12.;
@@ -239,8 +259,11 @@ impl Hub {
         {
             let item = |s: &'static str, k: &'static str, m, c| {
                 action(
-                    row![text(s).color(c).width(Fill), text(k).size(12).color(MUTED)]
-                        .align_y(Center),
+                    row![
+                        text(s).color(c).width(Fill),
+                        text(k).size(12).color(muted(&self.theme))
+                    ]
+                    .align_y(Center),
                     m,
                     false,
                 )
@@ -252,7 +275,7 @@ impl Hub {
                     tr("Подробности", "Details"),
                     "Ctrl+I",
                     Msg::Details(id),
-                    WHITE
+                    self.theme.palette().text
                 ),
                 item(
                     if r.pin {
@@ -262,15 +285,20 @@ impl Hub {
                     },
                     "Ctrl+P",
                     Msg::Pin(id),
-                    WHITE
+                    self.theme.palette().text
                 ),
-                item(tr("Удалить", "Delete"), "Ctrl+D", Msg::Remove(id), WARN)
+                item(
+                    tr("Удалить", "Delete"),
+                    "Ctrl+D",
+                    Msg::Remove(id),
+                    self.theme.palette().danger
+                )
             ])
             .width(206)
             .padding(5)
-            .style(|_| {
-                let mut s = bg(Color::from_rgb(0.07, 0.05, 0.09), 12.);
-                s.border = s.border.width(1.).color(Color::from_rgb(0.35, 0.29, 0.41));
+            .style(|t| {
+                let mut s = bg(card_color(t), 12.);
+                s.border = s.border.width(1.).color(muted(t).scale_alpha(0.45));
                 s
             });
             layers = layers.push(curtain(Msg::Dismiss)).push(at(
@@ -293,7 +321,7 @@ impl Hub {
         let mut entries = w::Column::new().spacing(2);
         if !self.clip.monitors() && !self.db.opt.private {
             entries=entries.push(container(column![
-                text(tr("Система не разрешает читать буфер в фоне. Добавляй вручную только несекретные данные.", "Background access unavailable. Only import non-sensitive data manually.")).size(13).color(MUTED),
+                text(tr("Система не разрешает читать буфер в фоне. Добавляй вручную только несекретные данные.", "Background access unavailable. Only import non-sensitive data manually.")).size(13).color(muted(&self.theme)),
                 btn(tr("Добавить из буфера","Import from clipboard"),Msg::Import)
             ].spacing(5)).padding(8).style(panel));
         }
@@ -304,14 +332,16 @@ impl Hub {
                     "Private mode · History paused",
                 ))
                 .size(13)
-                .color(ACCENT),
+                .color(link(&self.theme)),
             )
         }
         if self.rows.is_empty() {
             entries = entries.push(
-                container(text(tr("История пуста", "No clipboard history")).color(MUTED))
-                    .center_x(Fill)
-                    .padding(24),
+                container(
+                    text(tr("История пуста", "No clipboard history")).color(muted(&self.theme)),
+                )
+                .center_x(Fill)
+                .padding(24),
             )
         }
         for pin in [true, false] {
@@ -344,7 +374,7 @@ impl Hub {
                     container(
                         text(if r.kind == "files" { "▱" } else { "▤" })
                             .size(16)
-                            .color(ACCENT),
+                            .color(link(&self.theme)),
                     )
                     .center(25)
                     .style(panel)
@@ -370,9 +400,11 @@ impl Hub {
                 .align_y(Center)
                 .height(h);
                 let selected = idx == self.cursor;
-                entries = entries.push(container(tile).style(move |_| {
+                entries = entries.push(container(tile).style(move |t| {
                     bg(
-                        Color::from_rgba(0.82, 0.65, 0.96, if selected { 0.16 } else { 0. }),
+                        t.palette()
+                            .primary
+                            .scale_alpha(if selected { 0.19 } else { 0. }),
                         11.,
                     )
                 }));
@@ -401,7 +433,7 @@ impl Hub {
         };
         let fact = |key: &'static str, value: String| {
             row![
-                text(key).size(13).width(148).color(MUTED),
+                text(key).size(13).width(148).color(muted(&self.theme)),
                 text(value).width(Fill)
             ]
             .align_y(Center)
@@ -438,7 +470,9 @@ impl Hub {
         }
         body.push(
             row![
-                text(tr("Esc   назад", "Esc   Back")).color(MUTED).size(13),
+                text(tr("Esc   назад", "Esc   Back"))
+                    .color(muted(&self.theme))
+                    .size(13),
                 space().width(Fill),
                 btn(
                     if self.db.opt.paste && self.clip.can_paste() {
@@ -504,9 +538,12 @@ impl Hub {
         };
         if self.batch.is_empty() {
             page = page.push(
-                row![text(caption).size(12).color(MUTED), space().width(Fill),]
-                    .height(30)
-                    .align_y(Center),
+                row![
+                    text(caption).size(12).color(muted(&self.theme)),
+                    space().width(Fill),
+                ]
+                .height(30)
+                .align_y(Center),
             )
         } else {
             page = page.push(
@@ -546,7 +583,8 @@ impl Hub {
                     );
                     if self.tab == 1 && catalog::palette(&self.values[i]).is_some() {
                         let arrow = action(
-                            container(text("▾").size(12).color(WHITE)).center(Fill),
+                            container(text("▾").size(12).color(self.theme.palette().text))
+                                .center(Fill),
                             Msg::Palette(i),
                             false,
                         )
@@ -609,7 +647,7 @@ impl Hub {
                         } else {
                             key
                         })
-                        .color(ACCENT),
+                        .color(link(&self.theme)),
                         Msg::Record,
                         true
                     )
@@ -623,7 +661,7 @@ impl Hub {
                         "Нажми клавишу или сочетание. Esc — отмена.",
                         "Press a key or shortcut. Esc to cancel.",
                     ))
-                    .color(MUTED)
+                    .color(muted(&self.theme))
                     .size(12),
                 );
             } else if let Some(c) = &self.conflict {
@@ -635,7 +673,7 @@ impl Hub {
                             tr("уже занято", "is already in use"),
                             c.owner
                         ))
-                        .color(WARN)
+                        .color(self.theme.palette().danger)
                         .size(13),
                     )
                     .push(row![
@@ -684,14 +722,18 @@ impl Hub {
                                 "Command to bind in desktop settings",
                             ))
                             .size(13)
-                            .color(MUTED),
+                            .color(muted(&self.theme)),
                         )
                         .push(text("fuguhub --toggle"));
                 }
             }
         }
         if !self.key_error.is_empty() {
-            keys = keys.push(text(&self.key_error).size(12).color(WARN))
+            keys = keys.push(
+                text(&self.key_error)
+                    .size(12)
+                    .color(self.theme.palette().danger),
+            )
         }
         let mut days = row![text(tr("Удалять через", "Delete after")).width(Fill)].align_y(Center);
         for (n, s) in [
@@ -718,6 +760,106 @@ impl Hub {
                 32,
             ));
         }
+        let mut modes = w::Row::new().spacing(4);
+        for (mode, label) in [
+            (Mode::System, tr("Как в системе", "System")),
+            (Mode::Light, tr("Светлая", "Light")),
+            (Mode::Dark, tr("Тёмная", "Dark")),
+        ] {
+            modes = modes.push(choice(
+                label,
+                Msg::Set(Theme(mode)),
+                o.theme == mode,
+                14,
+                32,
+            ));
+        }
+        let [r, g, b] = self.system.accent(o);
+        let sample = container(space().width(22).height(22)).style(move |t| {
+            let mut s = bg(Color::from_rgb8(r, g, b), 7.);
+            s.border = s.border.width(1.).color(muted(t).scale_alpha(0.45));
+            s
+        });
+        let mut appearance = column![
+            modes,
+            row![
+                text(tr("Цвет системы", "System accent")).width(Fill),
+                sample,
+                text(format!("#{r:02X}{g:02X}{b:02X}"))
+                    .size(13)
+                    .color(muted(&self.theme)),
+                toggler(o.system_accent)
+                    .size(22)
+                    .on_toggle(|v| Msg::Set(SystemColor(v)))
+            ]
+            .height(36)
+            .spacing(10)
+            .align_y(Center),
+        ]
+        .spacing(4);
+        if !o.system_accent {
+            let mut colors = w::Row::new().spacing(6);
+            for rgb in [
+                [222, 66, 79],
+                [255, 128, 35],
+                [241, 183, 25],
+                [57, 174, 94],
+                [22, 166, 164],
+                [53, 132, 228],
+                [148, 94, 224],
+                [225, 85, 155],
+            ] {
+                let [r, g, b] = rgb;
+                let active = rgb == o.custom_color;
+                let swatch = button(space().width(Fill).height(24))
+                    .width(Fill)
+                    .padding(2)
+                    .style(move |t: &iced::Theme, status| {
+                        let edge = if active {
+                            3.
+                        } else if status == w::button::Status::Hovered {
+                            2.
+                        } else {
+                            0.
+                        };
+                        w::button::Style {
+                            background: Some(Color::from_rgb8(r, g, b).into()),
+                            border: Border::default()
+                                .rounded(9.)
+                                .width(edge)
+                                .color(t.palette().text),
+                            border_radius: 9.into(),
+                            ..Default::default()
+                        }
+                    })
+                    .on_press(Msg::Set(ColorValue(rgb)));
+                colors = colors.push(swatch);
+            }
+            appearance = appearance.push(colors);
+            for (i, label) in ["R", "G", "B"].iter().enumerate() {
+                let v = o.custom_color[i];
+                appearance = appearance.push(
+                    row![
+                        text(*label).size(13).width(20),
+                        slider(0..=255, v, move |x| Msg::Set(Channel(i, x))).width(Fill),
+                        text(v.to_string()).size(13).width(32)
+                    ]
+                    .height(27)
+                    .spacing(8)
+                    .align_y(Center),
+                );
+            }
+        }
+        appearance = appearance.push(
+            row![
+                text(tr("Непрозрачность", "Opacity")).width(Fill),
+                slider(45..=100, o.opacity, |x| Msg::Set(Opacity(x))).width(176),
+                text(format!("{}%", o.opacity)).width(45)
+            ]
+            .align_y(Center)
+            .spacing(12)
+            .height(36),
+        );
         let area = column![
             title(tr("Горячая клавиша", "Keyboard shortcut")),
             group(keys),
@@ -763,24 +905,15 @@ impl Hub {
                             "Copy only. Press Ctrl + V to paste."
                         ))
                         .size(13)
-                        .color(MUTED)
+                        .color(muted(&self.theme))
                     ]
                     .height(36)
                     .align_y(Center)
                 }
             ]),
             title(tr("Оформление", "Appearance")),
-            group(column![
-                row![
-                    text(tr("Непрозрачность", "Opacity")).width(Fill),
-                    slider(45..=100, o.opacity, |x| Msg::Set(Opacity(x))).width(176),
-                    text(format!("{}%", o.opacity)).width(45)
-                ]
-                .align_y(Center)
-                .spacing(12)
-                .height(36)
-            ]),
-            repository_footer()
+            group(appearance),
+            repository_footer(&self.theme)
         ]
         .spacing(10);
         column![header(tr("Настройки", "Settings")), list(area)]
@@ -790,17 +923,17 @@ impl Hub {
     }
 }
 
-fn repository_footer() -> El<'static> {
+fn repository_footer(theme: &iced::Theme) -> El<'static> {
     match repository_url(env!("CARGO_PKG_REPOSITORY")) {
         Some(url) => action(
             text(tr("FuguHub на GitHub ↗", "FuguHub on GitHub ↗"))
-                .color(ACCENT)
+                .color(link(theme))
                 .size(13),
             Msg::OpenRepository(url),
             false,
         )
         .into(),
-        None => text("FuguHub").color(MUTED).size(12).into(),
+        None => text("FuguHub").color(muted(theme)).size(12).into(),
     }
 }
 

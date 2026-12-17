@@ -34,6 +34,7 @@ pub enum Msg {
     Import,
     Portal(crate::portal::Status),
     ConfigurePortal,
+    Appearance(crate::appearance::System),
     OpenRepository(&'static str),
     Error(String),
     Prune,
@@ -76,6 +77,10 @@ pub enum Setting {
     Limit(i32),
     Days(u32),
     Opacity(u8),
+    Theme(crate::appearance::Mode),
+    SystemColor(bool),
+    ColorValue([u8; 3]),
+    Channel(usize, u8),
 }
 #[derive(PartialEq, Debug, Clone, Copy)]
 pub enum Page {
@@ -86,6 +91,9 @@ pub enum Page {
 }
 pub struct Hub {
     pub db: Store,
+    pub theme: iced::Theme,
+    pub system: crate::appearance::System,
+    refresh_theme: async_channel::Sender<()>,
     pub clip: Clipboard,
     pub rows: Vec<Entry>,
     pub thumbs: HashMap<i64, Handle>,
@@ -138,6 +146,8 @@ impl Hub {
                 None
             }
         };
+        let refresh_theme = crate::appearance::watch(tx.clone());
+        let system = crate::appearance::System::default();
         let portal = if shortcut.is_none() && !crate::shortcut::cosmic() {
             key_error.clear();
             Some(crate::portal::start(tx))
@@ -145,6 +155,9 @@ impl Hub {
             None
         };
         Ok(Self {
+            system,
+            refresh_theme,
+            theme: system.theme(&db.opt),
             minimized: false,
             portal,
             portal_status: crate::portal::Status::Checking,
@@ -222,7 +235,13 @@ impl Hub {
         Ok(())
     }
     fn set(&mut self, opt: Settings) -> Result<()> {
+        let prev = &self.db.opt;
+        let recolor =
+            prev.theme != opt.theme || self.system.accent(prev) != self.system.accent(&opt);
         self.db.configure(opt.clone())?;
+        if recolor {
+            self.theme = self.system.theme(&opt);
+        }
         *self.clip.opt.lock().unwrap() = opt;
         Ok(())
     }
@@ -276,6 +295,7 @@ impl Hub {
         if cmd == "--toggle" && self.window.is_some() {
             return Ok(self.close());
         }
+        let _ = self.refresh_theme.try_send(());
         let task = if self.window.is_none() && !self.clip.layer {
             self.size = Size::new(WIDTH, HEIGHT);
             self.place();
@@ -432,6 +452,10 @@ impl Hub {
     }
     fn handle(&mut self, msg: Msg) -> Result<Task<Msg>> {
         match msg {
+            Msg::Appearance(system) => {
+                self.system = system;
+                self.theme = system.theme(&self.db.opt);
+            }
             Msg::Portal(status) => self.portal_status = status,
             Msg::OpenRepository(url) => {
                 let mut browser = std::process::Command::new("xdg-open").arg(url).spawn()?;
@@ -597,8 +621,22 @@ impl Hub {
                     Setting::Limit(n) => o.limit = o.limit.saturating_add_signed(n).clamp(1, 500),
                     Setting::Days(n) => o.days = n,
                     Setting::Opacity(v) => o.opacity = v,
+                    Setting::Theme(mode) => o.theme = mode,
+                    Setting::SystemColor(on) => o.system_accent = on,
+                    Setting::ColorValue(rgb) => o.custom_color = rgb,
+                    Setting::Channel(i, v) => o.custom_color[i] = v,
                 }
                 self.set(o)?;
+                if matches!(
+                    change,
+                    Setting::Theme(_)
+                        | Setting::SystemColor(_)
+                        | Setting::ColorValue(_)
+                        | Setting::Channel(..)
+                        | Setting::Opacity(_)
+                ) {
+                    return Ok(Task::none());
+                }
                 if let Setting::Language(language) = change {
                     language.apply();
                     self.recording = false;

@@ -1,4 +1,5 @@
 #![forbid(unsafe_code)]
+mod appearance;
 mod catalog;
 mod clipboard;
 mod lang;
@@ -201,11 +202,11 @@ fn main() -> Result<()> {
         is_daemon: true,
         ..Default::default()
     })
-    .theme(|_: &ui::Hub, _| iced::Theme::Dark)
-    .style(|_, _| iced::theme::Style {
+    .theme(|hub: &ui::Hub, _| hub.theme.clone())
+    .style(|_, theme| iced::theme::Style {
         background_color: iced::Color::TRANSPARENT,
-        text_color: iced::Color::WHITE,
-        icon_color: iced::Color::WHITE,
+        text_color: theme.palette().text,
+        icon_color: theme.palette().text,
     })
     .subscription(ui::Hub::subscription)
     .run();
